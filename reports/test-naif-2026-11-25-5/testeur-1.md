@@ -132,7 +132,7 @@ Les endroits où ça décroche :
 
 Clarté : 7/10
 Facilité : 6/10
-Utile : 8/10
+Utilité : 8/10
 
 ---
 Non vérifié : je n'ai jugé que les captures. La page Géorgie n'a pas été ouverte dans ce parcours, et je n'ai pas testé l'outil avec un état choisi ni ouvert les paragraphes repliés.
