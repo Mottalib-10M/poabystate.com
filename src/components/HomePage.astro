@@ -1,0 +1,53 @@
+---
+/**
+ * Home (the pillar, §10.5): hero band with the signing checker, three routes (sign now, health care, court),
+ * the folded summary, the state-by-state body, then the state pages. Text: src/content/home.ts.
+ */
+import PageLayout from '../layouts/PageLayout.astro';
+import Clamp from './Clamp.astro';
+import Body from './Body.astro';
+import MiniSim from './calc/MiniSim';
+import { HOME } from '../content/home';
+import { route } from '../i18n/routes';
+import { PAGES } from '../lib/pages';
+import { helpers } from '../lib/helpers';
+import { RETRIEVED, STATES, PAGE_OF } from '../lib/engine/poa';
+import { day } from '../lib/fmt';
+import { AUTHOR_NAME } from '../data/site-config';
+import { faqSchema, organizationSchema, websiteSchema, webPageSchema, webApplicationSchema } from '../lib/seo';
+const lang = 'en';
+const x = HOME;
+const path = route('home', lang);
+const h = helpers();
+const sources = x.sources.map(([name, url]) => ({ name, url }));
+const jsonLd = [websiteSchema(lang), organizationSchema(lang), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), faqSchema(x.faqs, lang)];
+const routes = [
+  { t: 'You or your parent can still sign', d: 'Name someone you trust now: the steps, the form and who must be there.', id: 'how-to-get-power-of-attorney' },
+  { t: 'Memory is fading', d: 'Good and bad days: check capacity first, then sign.', id: 'power-of-attorney-with-dementia' },
+  { t: 'They can no longer sign', d: 'Only a court can name someone: compare the two routes.', id: 'guardianship-vs-power-of-attorney' },
+];
+const statePages = PAGES.filter((p) => p.group === 'states');
+const others = STATES.filter((s) => !PAGE_OF[s.code]).map((s) => s.name);
+---
+<PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} sources={sources} faqOuverte={0}>
+  <section slot="hero" class="hero-band mt-3">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-6">
+      <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
+      <p class="mt-2 text-base text-white sm:text-lg" set:html={x.answer()} />
+      <div id="calculator" data-outil data-chrome class="hero-card mt-5 scroll-mt-20 px-1 [&_.rechner-mini]:my-0 [&_.rechner-mini]:border-0 [&_.rechner-mini]:shadow-none"><MiniSim client:load kind="sign" title="Who must be there when you sign?" idPrefix="home" /></div>
+    </div>
+  </section>
+  <p class="mb-6 mt-1 text-sm text-navy-700">Independent site, not a law firm, sells nothing · statutes read on {day(RETRIEVED)} by the publisher, {AUTHOR_NAME} · <a href={route('method', lang)} class="underline">How we read the laws</a> · <a href={route('about', lang)} class="underline">About this site</a></p>
+  <nav data-chrome aria-label="Three routes" class="mb-8 grid gap-3 sm:grid-cols-3">
+    {routes.map((r) => <a href={route(r.id, lang)} class="block rounded-lg border-l-4 border-flag bg-white px-4 py-3 shadow-sm hover:bg-accent-50"><span class="block font-semibold text-accent-700">{r.t} →</span><span class="text-sm text-navy-700">{r.d}</span></a>)}
+  </nav>
+  <Clamp text={x.resume} lang={lang} id="clamp-home" class="mb-8" />
+  <article><Body html={x.body(h)} path={path} /></article>
+  <section data-chrome class="bande-teinte mt-10 rounded-lg px-4 py-5">
+    <h2 class="mb-3 text-2xl font-bold text-navy-900">States with a page of their own</h2>
+    <ul class="grid grid-cols-2 gap-2 text-sm sm:grid-cols-3 lg:grid-cols-4">
+      {statePages.map((p) => <li><a href={route(p.id, lang)} class="font-medium text-accent-700 underline-offset-2 hover:underline">{p.nav}</a></li>)}
+    </ul>
+    <p class="mt-3 text-sm text-navy-700">Every other jurisdiction ({others.length}) is in the tables above and in the checker, with its statute.</p>
+  </section>
+</PageLayout>

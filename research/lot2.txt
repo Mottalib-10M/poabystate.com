@@ -1,0 +1,10 @@
+GA|Georgia|O.C.G.A. 10-6B-5|N+1W|default|O.C.G.A. 31-32-5|advance directive for health care|2W|guardianship and conservatorship|O.C.G.A. 29-4
+HI|Hawaii|HRS 551E-5|S|default|HRS 327E-3|advance health-care directive|2W|N|guardianship and conservatorship|HRS 560:5
+ID|Idaho|Idaho Code 15-12-105|S|default|Idaho Code 39-4510|living will and durable power of attorney for health care|S|guardianship and conservatorship|Idaho Code 15-5
+IL|Illinois|755 ILCS 45/3-3|N+1W|default|755 ILCS 45/4-10|power of attorney for health care|1W|guardianship|755 ILCS 5/11a
+IN|Indiana|IC 30-5-4-1|N|default|IC 16-36-7-28|advance directive|2W|N|guardianship|IC 29-3
+IA|Iowa|Iowa Code 633B.105|S|default|Iowa Code 144B.3|durable power of attorney for health care|2W|N|guardianship and conservatorship|Iowa Code 633
+KS|Kansas|K.S.A. 58-652|N|words|K.S.A. 58-629|durable power of attorney for health care decisions|2W|N|guardianship and conservatorship|K.S.A. 59-3050
+KY|Kentucky|KRS 457.050|N|default|KRS 311.625|advance directive|2W|N|guardianship|KRS 387.500
+LA|Louisiana|La. Civ. Code art. 2993|S|default|La. R.S. 40:1151.2|declaration concerning life-sustaining procedures|2W|interdiction|La. Civ. Code art. 389
+ME|Maine|18-C M.R.S. 5-905|N|default|18-C M.R.S. 5-804|advance health-care directive|2W|guardianship and conservatorship|18-C M.R.S. art. 5

@@ -1,0 +1,10 @@
+MD|Maryland|Md. Est. & Trusts 17-110|N+2W|default|Md. Health-Gen. 5-602|advance directive|2W|guardianship|Md. Est. & Trusts 13-101
+MA|Massachusetts|M.G.L. c. 190B 5-501|S|words|M.G.L. c. 201D 2|health care proxy|2W|guardianship and conservatorship|M.G.L. c. 190B art. V
+MI|Michigan|MCL 556.205|N|2W|default|MCL 700.5506|patient advocate designation|2W|guardianship and conservatorship|MCL 700.5301
+MN|Minnesota|Minn. Stat. 523.23|N|default|Minn. Stat. 145C.03|health care directive|2W|N|guardianship and conservatorship|Minn. Stat. 524.5
+MS|Mississippi|Miss. Code 87-3-105|N|words|Miss. Code 41-41-209|advance health-care directive|2W|N|guardianship and conservatorship|Miss. Code 93-20
+MO|Missouri|RSMo 404.705|N|words|RSMo 404.800|durable power of attorney for health care|N|guardianship and conservatorship|RSMo 475
+MT|Montana|MCA 72-31-305|S|default|MCA 50-9-103|declaration and health care power of attorney|2W|guardianship and conservatorship|MCA 72-5
+NE|Nebraska|Neb. Rev. Stat. 30-4005|N|default|Neb. Rev. Stat. 30-3404|power of attorney for health care|2W|N|guardianship and conservatorship|Neb. Rev. Stat. 30-2601
+NV|Nevada|NRS 162A.220|N|2W|default|NRS 162A.790|durable power of attorney for health care decisions|2W|N|guardianship|NRS 159
+NH|New Hampshire|RSA 564-E:105|N|default|RSA 137-J:14|advance directive|2W|N|guardianship|RSA 464-A

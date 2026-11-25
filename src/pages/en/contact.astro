@@ -1,0 +1,24 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { route } from '../../i18n/routes';
+import { CONTACT_EMAIL } from '../../data/site-config';
+import { contactPageSchema } from '../../lib/seo';
+const lang = 'en';
+const path = route('contact', lang);
+const description = 'Write to POA By State about a signing rule, a state form or a guardianship statute that changed. E-mail only: no legal advice, nothing passed on to a lawyer.';
+---
+<PageLayout title="Contact POA By State: report a signing rule that changed" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <article class="prose prose-slate max-w-none prose-headings:font-serif">
+    <h1>Contact</h1>
+    <p>By e-mail: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form and no phone line, and nothing you write is passed on to a lawyer, a law firm or anyone else.</p>
+    <h2>What helps us most</h2>
+    <ul>
+      <li>A bill that changes how a power of attorney, a health care directive or a guardianship petition must be signed or filed, with its number and its link.</li>
+      <li>A witness rule, a notary rule or a statute citation we read wrong: quote the section that says otherwise.</li>
+      <li>A free official form (state agency, attorney general, court) we did not link.</li>
+      <li>Embedding the signing checker on a library, senior center, hospital or legal aid page: the code is on the <a href={route('widget', lang)}>embed page</a>.</li>
+    </ul>
+    <h2>What we cannot do</h2>
+    <p>We do not give legal advice, review a document, recommend a lawyer or notary, or file anything for you. The probate clerk can explain a guardianship filing, and a lawyer licensed in your state can advise on your own papers.</p>
+  </article>
+</PageLayout>

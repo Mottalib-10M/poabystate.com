@@ -1,0 +1,21 @@
+{
+ "name": "POA By State",
+ "short_name": "POA By State",
+ "description": "Power of attorney, advance directive and guardianship rules in all 50 states and DC: witnesses, notary, durability and official forms, from each statute.",
+ "start_url": "/en/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#0A3161",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

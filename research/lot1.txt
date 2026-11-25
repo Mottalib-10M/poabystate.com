@@ -1,0 +1,10 @@
+AL|Alabama|Ala. Code 26-1A-105|N|default|Ala. Code 22-8A-4|advance directive for health care|2W|guardianship and conservatorship|Ala. Code 26-2A
+AK|Alaska|AS 13.26.600|N|default|AS 13.52.010|advance health care directive|2W|N|guardianship and conservatorship|AS 13.26
+AZ|Arizona|ARS 14-5501|N+1W|words|ARS 36-3221|health care power of attorney and living will|1W|N|guardianship and conservatorship|ARS Title 14 ch. 5
+AR|Arkansas|Ark. Code 28-68-105|N|default|Ark. Code 20-6-104|advance directive|2W|guardianship|Ark. Code 28-65
+CA|California|Prob. Code 4121|N|2W|words|Prob. Code 4674|advance health care directive|2W|N|conservatorship|Prob. Code 1800
+CO|Colorado|C.R.S. 15-14-705|S|default|C.R.S. 15-14-506|medical durable power of attorney|S|guardianship and conservatorship|C.R.S. 15-14-301
+CT|Connecticut|C.G.S. 1-350d|N+2W|default|C.G.S. 19a-575a|health care instructions and health care representative|2W|conservatorship|C.G.S. 45a-644
+DE|Delaware|12 Del. C. 49A-105|N+1W|default|16 Del. C. 2503|advance health-care directive|2W|guardianship|12 Del. C. 3901
+DC|District of Columbia|D.C. Code 21-2601.05|S|default|D.C. Code 21-2205|durable power of attorney for health care|2W|guardianship and conservatorship|D.C. Code 21-2001
+FL|Florida|Fla. Stat. 709.2105|N+2W|words|Fla. Stat. 765.202|designation of health care surrogate|2W|guardianship|Fla. Stat. ch. 744

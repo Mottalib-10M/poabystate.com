@@ -1,0 +1,31 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import LegalIdentity from '../../components/LegalIdentity.astro';
+import { route } from '../../i18n/routes';
+import { AUTHOR_NAME, AUTHOR_DESC, CONTACT_EMAIL } from '../../data/site-config';
+import { VALUE } from '../../content/home';
+import { N_STATES } from '../../lib/engine/poa';
+import { profilePageSchema, breadcrumbSchema } from '../../lib/seo';
+const lang = 'en';
+const path = route('about', lang);
+const title = 'POA By State: Who Reads These Signing Rules, About, 2026';
+const description = 'POA By State in 2026: who publishes it, which statutes it reads for powers of attorney, directives and guardianship, what it leaves out and why it is free.';
+---
+<PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <article class="prose prose-slate max-w-none prose-headings:font-serif">
+    <h1>About POA By State</h1>
+    <p>{AUTHOR_DESC.en}</p>
+    <h2>Why this site exists</h2>
+    <p>A family that needs a power of attorney, often in a hurry because a parent is ill, asks practical questions: who has to be in the room when we sign, does it need a notary, will the bank accept it, and what if Mom can no longer sign at all. The first search results mostly belong to sellers of forms, online notaries and lawyer directories, which answer in general terms and then sell the next step. State statutes give the exact answer but are hard to read.</p>
+    <p>{VALUE}</p>
+    <h2>Who publishes it</h2>
+    <p>The site is published by {AUTHOR_NAME}, a company based in France that builds calculators on public data. Every rule on this site comes from the statute of one of the {N_STATES} U.S. jurisdictions or a federal agency, and each page links to the text it comes from. It is an independent site, not a law firm, a notary service or a forms seller. It gives no legal advice, represents no one, takes no referral fee, carries no affiliate link and asks for no contact details.</p>
+    <LegalIdentity lang={lang} />
+    <h2>What it relies on</h2>
+    <p>The power of attorney statute, health care directive statute and guardianship statute of each of the 50 states and the District of Columbia, read on the legislature’s site where it answered and otherwise on a public copy of the code, which the page then labels as unofficial; the official health care forms that states publish; and federal sources such as the IRS instructions for Form 2848.</p>
+    <h2>What it leaves out</h2>
+    <p>Advice about your situation, which only a lawyer licensed in your state can give; county recording fees and court filing fees, which vary locally; the tax and Medicaid consequences of gifts by an agent; and the rules of individual banks. The <a href={route('method', lang)}>method page</a> lists every simplification and the <a href={route('editorial', lang)}>editorial policy</a> explains corrections.</p>
+    <h2>Contact</h2>
+    <p><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>, for a rule that changed or a statute we read wrong. We answer questions about a rule or a source, not about your family’s case.</p>
+  </article>
+</PageLayout>

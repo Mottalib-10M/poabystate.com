@@ -1,0 +1,50 @@
+---
+/** Method: what was read, how each rule is used, a worked example, the limits. Figures from the engine. */
+import PageLayout from '../../layouts/PageLayout.astro';
+import { route } from '../../i18n/routes';
+import { STATES, N_STATES, RETRIEVED, st, signLabel, peopleNeeded, stillValid, cap } from '../../lib/engine/poa';
+import { N } from '../../lib/blocks';
+import { day, num } from '../../lib/fmt';
+import { table } from '../../lib/helpers';
+import { VALUE } from '../../content/home';
+import { breadcrumbSchema, webPageSchema } from '../../lib/seo';
+const lang = 'en';
+const path = route('method', lang);
+const title = 'POA Signing Rules Method 2026: How Each State Law Was Read';
+const description = 'How the power of attorney, directive and guardianship rules on this site were read in 2026: statute text, public copies of the codes, dates and known limits.';
+const n = (r: string) => STATES.filter((s) => s.read === r).length;
+const FL = st('FL'); const TX = st('TX');
+const vFL = stillValid(FL, 'silent', 'incapacity'); const vTX = stillValid(TX, 'silent', 'incapacity');
+const secondary = STATES.filter((s) => s.read === 'secondary').map((s) => s.name).join(', ');
+---
+<PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'How we read the laws', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'How we read the laws', path }])]} breadcrumbs={[{ label: 'How we read the laws' }]}>
+  <article class="prose prose-slate max-w-none prose-headings:font-serif">
+    <h1>How we read the power of attorney laws</h1>
+    <p><strong>Every rule on this site comes from the statute of the state, read on {day(RETRIEVED)}, and every page and calculator computes from one data file built from those readings. Nothing is a legal opinion and nothing updates by itself.</strong></p>
+    <p>{VALUE}</p>
+    <h2>1. Three statutes in {num(N_STATES)} jurisdictions</h2>
+    <p>For each of the 50 states and DC we read three texts: the execution section of the power of attorney statute (notary, witnesses, durability, whether the state adopted the Uniform Power of Attorney Act and prints a statutory form); the execution section of the health care directive statute (its name, witnesses, notary, who may not witness); and the guardianship statute (the name of the court-appointed decision-maker and any maximum length of an emergency appointment). Each row keeps the citation, the address read and one of three reading marks:</p>
+    <ul>
+      <li><strong>statute read on the official site</strong> ({n('statute')} jurisdictions);</li>
+      <li><strong>statute read on a public copy of the code</strong> ({n('mirror')}): the legislature’s site refused automated reading, so we read the same section on a public mirror; links to those copies say “unofficial copy”;</li>
+      <li><strong>rule from secondary sources</strong> ({n('secondary')}: {secondary}): one point of the row could not be confirmed in the statute text and is shown as the prevailing practice; check it with the clerk or a lawyer.</li>
+    </ul>
+    <p>Guides published by law firms and form sellers were read only to see what readers are told, never to take a rule. Where they disagree with the statute, the statute wins.</p>
+    <h2>2. How the signing rule is coded</h2>
+    <p>Each document gets three values: whether a notary acknowledgment is required, how many witnesses, and whether either one is enough. That gives the plain answer the checker shows, such as “{signLabel(FL.poa.sign)}” for Florida or “{signLabel(TX.poa.sign)}” for Texas, and the minimum number of people besides the signer ({num(peopleNeeded(FL.poa.sign))} in Florida). Today {num(N.poaNotary())} jurisdictions require a notary for a financial power of attorney and {num(N.poaNone())} require nothing beyond the signature.</p>
+    <h2>3. A worked example: durability</h2>
+    <p>A power of attorney that says nothing about incapacity is tested in two states:</p>
+    <Fragment set:html={table(['', FL.name, TX.name], [['Durable by default', FL.poa.durable ? 'yes' : 'no', TX.poa.durable ? 'yes' : 'no'], ['Principal loses capacity', vFL.valid ? 'still valid' : 'stops', vTX.valid ? 'still valid' : 'stops'], ['Sign before', cap(signLabel(FL.poa.sign)), cap(signLabel(TX.poa.sign))]], 'The example, step by step')} />
+    <p>{vFL.why} {vTX.why}</p>
+    <h2>4. The other calculators</h2>
+    <p>The cost calculators add the figures you enter (notary fee, witnesses, recording, filing, evaluation, bond premium, lawyer hours); default values are typical orders of magnitude, not a quote. The date calculators add the statutory periods to the date you choose: the end of a temporary guardianship, the LPS holds in California, the last tax year IRS Form 2848 can cover.</p>
+    <h2>5. Limits</h2>
+    <ul>
+      <li>The readings are dated {day(RETRIEVED)}; a law passed after that date is not reflected until we read it again. Oklahoma’s 2026 health care law, effective July 1, 2027, is noted on its row.</li>
+      <li>Rules on real estate recording, bank practice, county fees and Medicaid planning were not read and are not computed.</li>
+      <li>Older documents signed under a previous law usually stay valid under that law; the pages say so where the state says it.</li>
+      <li>Nothing here is legal advice; a lawyer licensed in your state is the one who can answer for your case.</li>
+    </ul>
+    <p>Corrections: <a href={route('contact', lang)}>contact page</a>.</p>
+  </article>
+</PageLayout>

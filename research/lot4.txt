@@ -1,0 +1,10 @@
+NJ|New Jersey|N.J.S.A. 46:2B-8.9|N|words|N.J.S.A. 26:2H-56|advance directive for health care|2W|N|guardianship|N.J.S.A. 3B:12
+NM|New Mexico|NMSA 45-5B-105|S|default|NMSA 24-7A-4|advance health-care directive|S|guardianship and conservatorship|NMSA 45-5
+NY|New York|GOL 5-1501B|N+2W|default|PHL 2981|health care proxy|2W|guardianship|Mental Hygiene Law art. 81
+NC|North Carolina|N.C.G.S. 32C-1-105|N|default|N.C.G.S. 32A-16|health care power of attorney|2W+N|guardianship|N.C.G.S. ch. 35A
+ND|North Dakota|N.D.C.C. 30.1-30-01|N|words|N.D.C.C. 23-06.5-05|health care directive|2W|N|guardianship and conservatorship|N.D.C.C. 30.1-28
+OH|Ohio|O.R.C. 1337.25|N|default|O.R.C. 1337.12|health care power of attorney|2W|N|guardianship|O.R.C. ch. 2111
+OK|Oklahoma|15 O.S. 1003|N|default|63 O.S. 3101.4|advance directive for health care|2W|guardianship and conservatorship|30 O.S. 1-101
+OR|Oregon|ORS 127.005|N|words|ORS 127.515|advance directive|2W|guardianship and conservatorship|ORS ch. 125
+PA|Pennsylvania|20 Pa.C.S. 5601|N+2W|default|20 Pa.C.S. 5452|health care power of attorney|2W|guardianship|20 Pa.C.S. ch. 55
+RI|Rhode Island|R.I. Gen. Laws 34-22-6.1|N|words|R.I. Gen. Laws 23-4.10-2|durable power of attorney for health care|2W|N|guardianship|R.I. Gen. Laws 33-15

@@ -1,0 +1,11 @@
+SC|South Carolina|S.C. Code 62-8-105|N+2W|default|S.C. Code 62-5-504|health care power of attorney|2W|guardianship and conservatorship|S.C. Code 62-5
+SD|South Dakota|SDCL 59-7-2.1|N|words|SDCL 34-12C-3|durable power of attorney for health care|2W|N|guardianship and conservatorship|SDCL 29A-5
+TN|Tennessee|T.C.A. 34-6-102|N|words|T.C.A. 68-11-1803|advance directive|2W|N|conservatorship|T.C.A. 34-3
+TX|Texas|Tex. Est. Code 751.0021|N|default|Tex. Health & Safety Code 166.154|medical power of attorney|2W|N|guardianship|Tex. Est. Code Title 3
+UT|Utah|Utah Code 75-9-105|N|default|Utah Code 75-2a-107|advance health care directive|1W|guardianship and conservatorship|Utah Code 75-5
+VT|Vermont|14 V.S.A. 4005|N+1W|default|18 V.S.A. 9703|advance directive|2W|guardianship|14 V.S.A. 3061
+VA|Virginia|Va. Code 64.2-1603|N|default|Va. Code 54.1-2983|advance medical directive|2W|guardianship and conservatorship|Va. Code 64.2-2000
+WA|Washington|RCW 11.125.050|N|2W|default|RCW 70.122.030|health care directive|2W|N|guardianship and conservatorship|RCW 11.130
+WV|West Virginia|W. Va. Code 39B-1-105|N|default|W. Va. Code 16-30-4|living will and medical power of attorney|2W+N|guardianship and conservatorship|W. Va. Code 44A
+WI|Wisconsin|Wis. Stat. 244.05|N|default|Wis. Stat. 155.10|power of attorney for health care|2W|guardianship|Wis. Stat. ch. 54
+WY|Wyoming|Wyo. Stat. 3-9-105|N|default|Wyo. Stat. 35-22-403|advance health care directive|2W|N|guardianship and conservatorship|Wyo. Stat. 3-2

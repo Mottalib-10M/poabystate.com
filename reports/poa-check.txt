@@ -1,0 +1,106 @@
+
+> poabystate.com@0.1.0 check
+> python3 scripts/check-code.py . && npm run build && npx vitest run && node scripts/typo-nbsp.mjs dist --check && node scripts/check-legal.mjs && python3 scripts/check-seo.py . && python3 scripts/check-unique.py . && python3 scripts/check-trame.py . && python3 scripts/check-liens.py . && node scripts/check-layout.mjs . && node scripts/check-sources.mjs . && python3 scripts/check-simulateurs.py . && python3 scripts/check-hreflang.py . && python3 scripts/check-anglais.py . && python3 scripts/check-portefeuille.py . && python3 scripts/check-cookies.py . && node scripts/check-url-propre.mjs . && node scripts/check-premier-ecran.mjs . && node scripts/check-droits.mjs . && node scripts/check-copie.mjs . && node scripts/check-nombres.mjs . && node scripts/check-contraste.mjs . && node scripts/check-saisie.mjs . && python3 scripts/check-regles.py . && python3 scripts/check-motcle.py .
+
+check-code : 0 défaut (barre en bas, formateurs, tests sur dist/)
+
+> poabystate.com@0.1.0 build
+> astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
+
+16:32:36 [types] Generated 18ms
+16:32:36 [build] output: "static"
+16:32:36 [build] mode: "static"
+16:32:36 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com/dist/
+16:32:36 [build] Collecting build info...
+16:32:36 [build] ✓ Completed in 33ms.
+16:32:36 [build] Building static entrypoints...
+16:32:39 [vite] ✓ built in 2.50s
+16:32:39 [vite] ✓ built in 537ms
+16:32:39 [build] Rearranging server assets...
+
+ generating static routes 
+16:32:39   ├─ /404.html (+10ms) 
+16:32:39   ├─ /embed/poa-signing-checker/index.html (+14ms) 
+16:32:39   ├─ /en/about/index.html (+6ms) 
+16:32:39   ├─ /en/contact/index.html (+4ms) 
+16:32:39   ├─ /en/cookies/index.html (+4ms) 
+16:32:39   ├─ /en/editorial-policy/index.html (+4ms) 
+16:32:39   ├─ /en/legal-notice/index.html (+3ms) 
+16:32:39   ├─ /en/method/index.html (+4ms) 
+16:32:39   ├─ /en/privacy/index.html (+5ms) 
+16:32:39   ├─ /en/widget/index.html (+3ms) 
+16:32:39   ├─ /en/index.html (+9ms) 
+16:32:39   ├─ /en/durable-power-of-attorney/index.html (+9ms) 
+16:32:39   ├─ /en/how-to-get-power-of-attorney/index.html (+7ms) 
+16:32:39   ├─ /en/does-power-of-attorney-need-to-be-notarized/index.html (+7ms) 
+16:32:39   ├─ /en/medical-power-of-attorney/index.html (+6ms) 
+16:32:39   ├─ /en/financial-power-of-attorney/index.html (+5ms) 
+16:32:39   ├─ /en/limited-power-of-attorney/index.html (+4ms) 
+16:32:39   ├─ /en/general-power-of-attorney-form/index.html (+5ms) 
+16:32:39   ├─ /en/springing-power-of-attorney/index.html (+4ms) 
+16:32:39   ├─ /en/power-of-attorney-revocation-form/index.html (+6ms) 
+16:32:39   ├─ /en/power-of-attorney-for-minor/index.html (+5ms) 
+16:32:39   ├─ /en/vehicle-power-of-attorney/index.html (+4ms) 
+16:32:39   ├─ /en/power-of-attorney-with-dementia/index.html (+4ms) 
+16:32:39   ├─ /en/irs-2848/index.html (+4ms) 
+16:32:39   ├─ /en/advance-directive-form/index.html (+4ms) 
+16:32:39   ├─ /en/healthcare-directive/index.html (+3ms) 
+16:32:39   ├─ /en/living-will/index.html (+3ms) 
+16:32:39   ├─ /en/health-care-proxy/index.html (+3ms) 
+16:32:39   ├─ /en/psychiatric-advance-directive/index.html (+3ms) 
+16:32:39   ├─ /en/five-wishes-documents/index.html (+3ms) 
+16:32:39   ├─ /en/living-will-template/index.html (+4ms) 
+16:32:39   ├─ /en/guardianship/index.html (+4ms) 
+16:32:40   ├─ /en/conservatorship/index.html (+3ms) 
+16:32:40   ├─ /en/temporary-guardianship/index.html (+5ms) 
+16:32:40   ├─ /en/guardianship-and-conservatorship/index.html (+3ms) 
+16:32:40   ├─ /en/lps-conservatorship/index.html (+4ms) 
+16:32:40   ├─ /en/guardianship-forms/index.html (+4ms) 
+16:32:40   ├─ /en/guardianship-vs-power-of-attorney/index.html (+3ms) 
+16:32:40   ├─ /en/guardianship-medical/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-florida/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-california/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-new-york/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-north-carolina/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-ohio/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-pennsylvania/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-texas/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-virginia/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-washington-state/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-illinois/index.html (+4ms) 
+16:32:40   ├─ /en/power-of-attorney-michigan/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-arizona/index.html (+3ms) 
+16:32:40   ├─ /en/power-of-attorney-georgia/index.html (+4ms) 
+16:32:40   ├─ /llms.txt (+2ms) 
+16:32:40   ├─ /index.html (+7ms) 
+16:32:40 ✓ Completed in 274ms.
+
+16:32:40 [build] ✓ Completed in 3.36s.
+16:32:40 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+16:32:40 [build] 53 page(s) built in 3.42s
+16:32:40 [build] Complete!
+typo-nbsp: 0 espace(s) rendue(s) insécable(s) dans 0 page(s)
+check-snippets : 44 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes
+
+ RUN  v4.1.12 /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com
+
+
+ Test Files  3 passed (3)
+      Tests  69 passed (69)
+   Start at  16:32:40
+   Duration  499ms (transform 396ms, setup 0ms, import 540ms, tests 242ms, environment 0ms)
+
+typo-nbsp: 0 espace(s) à corriger dans 0 page(s)
+typo-nbsp: 0 décimale(s) avec un point dans une langue à virgule
+typo-nbsp: 0 pourcentage(s) écrit(s) mal placé(s) : « 20 % » là où la langue écrit « 20% », ou après le nombre en turc, qui écrit « %20 » (souvent dans un composant React : corriger la source)
+typo-nbsp: 0 mot(s) français sans accent ou avec un accent faux
+Identité légale complète, aucune mention provisoire.
+. : 44 pages indexables, 0 à corriger
+
+. : 44 pages comparées, 0 paire(s) trop proches, 0 question(s) recyclée(s)
+
+. : 52 pages, 0 à corriger, 0 question(s) de FAQ recyclée(s)
+. : 56 pages, 0 cible(s) morte(s), 0 lien(s) a corriger, 0 route(s) vide(s)
+check-layout: 44 pages × 4 largeurs, 2 défaut(s)
+  [mobile 320] /en/durable-power-of-attorney/ — hauteurs de champs hétérogènes : 51 / 61 px
+  [mobile 320] /en/springing-power-of-attorney/ — hauteurs de champs hétérogènes : 51 / 61 px

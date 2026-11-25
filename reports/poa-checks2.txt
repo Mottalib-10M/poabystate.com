@@ -1,0 +1,102 @@
+=== node scripts/check-layout.mjs .
+check-layout: 44 pages × 4 largeurs, 0 défaut(s)
+--- rc 0
+=== node scripts/check-sources.mjs .
+  ? 403 https://law.justia.com/codes/new-mexico/chapter-45/article-5b/part-1/section-45-5b-105/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-mexico/chapter-24/article-7a/section-24-7a-2/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-mexico/chapter-45/article-5/part-3/section-45-5-310/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/tennessee/title-34/chapter-6/part-1/section-34-6-102/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/tennessee/title-68/health/chapter-11/part-18/section-68-11-1803/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/tennessee/title-34/chapter-1/section-34-1-132/  (à vérifier à la main)
+  ? 403 https://law.justia.com/x  (à vérifier à la main)
+  ? 403 https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0551E/HRS_0551E-0003.htm  (à vérifier à la main)
+  ? 403 https://www.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0003.htm  (à vérifier à la main)
+  ? 403 https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0005-0312.htm  (à vérifier à la main)
+  ? 403 https://www.marylandattorneygeneral.gov/Health%20Policy%20Documents/adirective.pdf  (à vérifier à la main)
+  ? 403 https://www.leg.state.nv.us/NRS/NRS-162A.html  (à vérifier à la main)
+  ? 403 https://www.leg.state.nv.us/NRS/NRS-159.html  (à vérifier à la main)
+  ? 403 https://gc.nh.gov/rsa/html/LVI/564-E/564-E-105.htm  (à vérifier à la main)
+  ? 403 https://www.nysenate.gov/legislation/laws/GOB/5-1501B  (à vérifier à la main)
+  ? 403 https://www.nysenate.gov/legislation/laws/PBH/2981  (à vérifier à la main)
+  ? 403 https://www.nysenate.gov/legislation/laws/MHY/81.23  (à vérifier à la main)
+  ? 403 https://www.health.ny.gov/publications/1430.pdf  (à vérifier à la main)
+  ? 403 https://www.health.ny.gov/professionals/patients/health_care_proxy/  (à vérifier à la main)
+  ? 403 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_32C/GS_32C-1-105.html  (à vérifier à la main)
+  ? 403 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_32A/GS_32A-16.html  (à vérifier à la main)
+  ? 403 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_35A.html  (à vérifier à la main)
+  ? 405 https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care  (à vérifier à la main)
+  ? 405 https://www.nia.nih.gov/health/legal-and-financial-planning/legal-and-financial-planning-people-dementia  (à vérifier à la main)
+  ? 403 https://www.samhsa.gov/resource/dbhis/practical-guide-psychiatric-advance-directives  (à vérifier à la main)
+--- rc 1
+=== python3 scripts/check-simulateurs.py .
+. : 42 page(s) de contenu, 0 sans simulateur
+--- rc 0
+=== python3 scripts/check-hreflang.py .
+. : 44 pages, 0 avec hreflang, 0 à corriger
+--- rc 0
+=== python3 scripts/check-anglais.py .
+. : site anglophone, contrôle sans objet.
+--- rc 0
+=== python3 scripts/check-portefeuille.py .
+check-portefeuille : 0 paragraphe(s) copiés, 0 site(s) du portefeuille liés, 59 sites comparés.
+--- rc 0
+=== python3 scripts/check-cookies.py .
+check-cookies : 0 défaut (54 pages, Clarity sur 0, GA4 sur 0, langues en)
+--- rc 0
+=== node scripts/check-url-propre.mjs .
+check-url-propre: 44 page(s) du sitemap, 0 défaut(s)
+--- rc 0
+=== node scripts/check-premier-ecran.mjs .
+check-premier-ecran : 0 page(s) fautive(s) sur 42 page(s) à simulateur (44 pages lues)
+--- rc 0
+=== node scripts/check-droits.mjs .
+check-droits : 52 page(s) lues dans dist ; licences citées : aucune ; workflow planifié : non
+  (a) liens soumis à autorisation (citer l’organisme sans lien : titre, adresse en texte, date) : 0
+  (b) relais juridique présenté comme officiel (lien vers le texte officiel, ou « relais non officiel ») : 7
+      /en/guardianship/index.html → https://law.justia.com/codes/arkansas/title-28/subtitle-5/chapter-65/
+      /en/guardianship/index.html → https://colorado.public.law/statutes/crs_15-14-312
+      /en/guardianship/index.html → https://law.justia.com/codes/georgia/title-29/chapter-4/
+      /en/guardianship/index.html → https://law.justia.com/codes/mississippi/title-93/chapter-20/
+      /en/guardianship/index.html → https://law.justia.com/codes/new-jersey/title-3b/section-3b-12-24-1/
+      /en/guardianship/index.html → https://law.justia.com/codes/new-mexico/chapter-45/article-5/part-3/section-45-5-310/
+      /en/guardianship/index.html → https://law.justia.com/codes/tennessee/title-34/chapter-1/section-34-1-132/
+  (c) copie web.archive.org présentée comme officielle (écrire « copie archivée du JJ/MM/AAAA ») : 0
+  (d) attribution de licence absente du pied de page : 0
+  (e) promesse de mise à jour sans workflow planifié (écrire « lu le JJ/MM/AAAA, mise à jour manuelle ») : 0
+check-droits : 7 défaut(s)
+--- rc 1
+=== node scripts/check-copie.mjs .
+check-copie : sans objet (pas de data/textes-sources/*.txt)
+--- rc 0
+=== node scripts/check-nombres.mjs .
+  40 page(s), 0 champ(s) mal formaté(s)
+--- rc 0
+=== node scripts/check-contraste.mjs .
+check-contraste: 44 page(s), 2 texte(s) sous le seuil
+  /en/guardianship/ — label « Lawyer hourly rate » : 1.25:1 < 4.5 (rgb(51, 65, 85) sur rgb(10, 49, 97), 15 px) [mb-1 block text-sm font-medium text-navy-700]
+  /en/how-to-get-power-of-attorney/ — label « Paid witnesses, each » : 1.25:1 < 4.5 (rgb(51, 65, 85) sur rgb(10, 49, 97), 15 px) [mb-1 block text-sm font-medium text-navy-700]
+--- rc 1
+=== node scripts/check-saisie.mjs .
+check-saisie: 9 page(s) à calculateur, 0 défaut(s)
+--- rc 0
+=== python3 scripts/check-regles.py .
+  trame        ok         site le plus proche : restrainingorderbystate.com (build local) (32 % de blocs en commun)
+  chiffres     ok         date de mise à jour visible · 49 source(s) officielle(s) liée(s)
+  credibilite  ok         À propos lié · méthode liée
+  reseau       ok         liens vers : aucun site du portefeuille
+  publicite    ok         0 emplacement(s) publicitaire(s) sur l’accueil
+check-regles : 306 accueils comparés, 0 règle(s) KO ou à revoir
+--- rc 0
+=== python3 scripts/check-motcle.py .
+check-motcle : 5/42 page(s) où le terme-clé du titre manque {'H2': 5}
+  /en/power-of-attorney-california/             « CA Power of Attorney Form » absent de : H2
+      1er § : A  CA power of attorney form  is valid when signed before two witnesses or a notary (Cal. 
+  /en/power-of-attorney-georgia/                « Power of Attorney Georgia » absent de : H2
+      1er § : A  power of attorney in Georgia  must be signed before a notary and one witness (O.C.G.A. 
+  /en/power-of-attorney-new-york/               « Power of Attorney New York » absent de : H2
+      1er § : A  power of attorney in New York  needs a notary and two witnesses (N.Y. Gen. Oblig. Law §
+  /en/power-of-attorney-virginia/               « Power of Attorney Form Virginia » absent de : H2
+      1er § : A  power of attorney form in Virginia  is valid with your signature alone (Va. Code § 64.2
+  /en/power-of-attorney-washington-state/       « Power of Attorney Form Washington State » absent de : H2
+      1er § : A  power of attorney form in Washington State  must be signed before two witnesses or a no
+--- rc 1

@@ -1,0 +1,19 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { route } from '../../i18n/routes';
+import { AUTHOR_NAME } from '../../data/site-config';
+const lang = 'en';
+---
+<PageLayout title="Editorial policy of POA By State: statutes read and dated" description="How POA By State writes its pages: signing rules read in each state statute, official forms linked, every rule dated and cited, no forms sold and never legal advice." lang={lang} noindex={true} breadcrumbs={[{ label: 'Editorial policy' }]} showAuthor={false}>
+  <article class="prose prose-slate max-w-none prose-headings:font-serif">
+    <h1>Editorial policy</h1>
+    <h2>Where the figures come from</h2>
+    <p>A signing rule enters the site only when it was read in the statute itself, on the legislature’s site or a public mirror of the code. A form is linked only when a state agency, an attorney general or a court publishes it. Each rule is stored with its citation, the address of what was read and the date. Law firm, notary and legal-forms pages are read to see what readers are told, never to take a rule.</p>
+    <h2>How pages are written</h2>
+    <p>No rule is typed into the text. The data live in one file built from our readings, and every page computes its tables and answers from it when the site is built, with the same engine as the calculators. A rule that could not be confirmed in the statute is not shown.</p>
+    <h2>Money</h2>
+    <p>{AUTHOR_NAME} receives nothing from law firms, online notaries, legal-forms sellers or estate planning apps, and links to none of them as a sponsor. There is no advertising today; if some is added it will be labeled and never placed above a calculator.</p>
+    <h2>Updates and corrections</h2>
+    <p>Nothing on the site updates by itself. Each page shows the date its sources were last read. When a state changes a signing rule, the pages keep what they show until the new law is read. A reported error is checked against the official text and, once fixed, moves the date. Write through the <a href={route('contact', lang)}>contact page</a>; the rules are on the <a href={route('method', lang)}>method page</a>.</p>
+  </article>
+</PageLayout>

@@ -1,0 +1,51 @@
+AL|Alabama|Ala. Code 26-1A-105|N|default|Ala. Code 22-8A-4|advance directive for health care|2W|guardianship and conservatorship|Ala. Code 26-2A
+AK|Alaska|AS 13.26.600|N|default|AS 13.52.010|advance health care directive|2W|N|guardianship and conservatorship|AS 13.26
+AZ|Arizona|ARS 14-5501|N+1W|words|ARS 36-3221|health care power of attorney and living will|1W|N|guardianship and conservatorship|ARS Title 14 ch. 5
+AR|Arkansas|Ark. Code 28-68-105|N|default|Ark. Code 20-6-104|advance directive|2W|guardianship|Ark. Code 28-65
+CA|California|Prob. Code 4121|N|2W|words|Prob. Code 4674|advance health care directive|2W|N|conservatorship|Prob. Code 1800
+CO|Colorado|C.R.S. 15-14-705|S|default|C.R.S. 15-14-506|medical durable power of attorney|S|guardianship and conservatorship|C.R.S. 15-14-301
+CT|Connecticut|C.G.S. 1-350d|N+2W|default|C.G.S. 19a-575a|health care instructions and health care representative|2W|conservatorship|C.G.S. 45a-644
+DE|Delaware|12 Del. C. 49A-105|N+1W|default|16 Del. C. 2503|advance health-care directive|2W|guardianship|12 Del. C. 3901
+DC|District of Columbia|D.C. Code 21-2601.05|S|default|D.C. Code 21-2205|durable power of attorney for health care|2W|guardianship and conservatorship|D.C. Code 21-2001
+FL|Florida|Fla. Stat. 709.2105|N+2W|words|Fla. Stat. 765.202|designation of health care surrogate|2W|guardianship|Fla. Stat. ch. 744
+GA|Georgia|O.C.G.A. 10-6B-5|N+1W|default|O.C.G.A. 31-32-5|advance directive for health care|2W|guardianship and conservatorship|O.C.G.A. 29-4
+HI|Hawaii|HRS 551E-5|S|default|HRS 327E-3|advance health-care directive|2W|N|guardianship and conservatorship|HRS 560:5
+ID|Idaho|Idaho Code 15-12-105|S|default|Idaho Code 39-4510|living will and durable power of attorney for health care|S|guardianship and conservatorship|Idaho Code 15-5
+IL|Illinois|755 ILCS 45/3-3|N+1W|default|755 ILCS 45/4-10|power of attorney for health care|1W|guardianship|755 ILCS 5/11a
+IN|Indiana|IC 30-5-4-1|N|default|IC 16-36-7-28|advance directive|2W|N|guardianship|IC 29-3
+IA|Iowa|Iowa Code 633B.105|S|default|Iowa Code 144B.3|durable power of attorney for health care|2W|N|guardianship and conservatorship|Iowa Code 633
+KS|Kansas|K.S.A. 58-652|N|words|K.S.A. 58-629|durable power of attorney for health care decisions|2W|N|guardianship and conservatorship|K.S.A. 59-3050
+KY|Kentucky|KRS 457.050|N|default|KRS 311.625|advance directive|2W|N|guardianship|KRS 387.500
+LA|Louisiana|La. Civ. Code art. 2993|S|default|La. R.S. 40:1151.2|declaration concerning life-sustaining procedures|2W|interdiction|La. Civ. Code art. 389
+ME|Maine|18-C M.R.S. 5-905|N|default|18-C M.R.S. 5-804|advance health-care directive|2W|guardianship and conservatorship|18-C M.R.S. art. 5
+MD|Maryland|Md. Est. & Trusts 17-110|N+2W|default|Md. Health-Gen. 5-602|advance directive|2W|guardianship|Md. Est. & Trusts 13-101
+MA|Massachusetts|M.G.L. c. 190B 5-501|S|words|M.G.L. c. 201D 2|health care proxy|2W|guardianship and conservatorship|M.G.L. c. 190B art. V
+MI|Michigan|MCL 556.205|N|2W|default|MCL 700.5506|patient advocate designation|2W|guardianship and conservatorship|MCL 700.5301
+MN|Minnesota|Minn. Stat. 523.23|N|default|Minn. Stat. 145C.03|health care directive|2W|N|guardianship and conservatorship|Minn. Stat. 524.5
+MS|Mississippi|Miss. Code 87-3-105|N|words|Miss. Code 41-41-209|advance health-care directive|2W|N|guardianship and conservatorship|Miss. Code 93-20
+MO|Missouri|RSMo 404.705|N|words|RSMo 404.800|durable power of attorney for health care|N|guardianship and conservatorship|RSMo 475
+MT|Montana|MCA 72-31-305|S|default|MCA 50-9-103|declaration and health care power of attorney|2W|guardianship and conservatorship|MCA 72-5
+NE|Nebraska|Neb. Rev. Stat. 30-4005|N|default|Neb. Rev. Stat. 30-3404|power of attorney for health care|2W|N|guardianship and conservatorship|Neb. Rev. Stat. 30-2601
+NV|Nevada|NRS 162A.220|N|2W|default|NRS 162A.790|durable power of attorney for health care decisions|2W|N|guardianship|NRS 159
+NH|New Hampshire|RSA 564-E:105|N|default|RSA 137-J:14|advance directive|2W|N|guardianship|RSA 464-A
+NJ|New Jersey|N.J.S.A. 46:2B-8.9|N|words|N.J.S.A. 26:2H-56|advance directive for health care|2W|N|guardianship|N.J.S.A. 3B:12
+NM|New Mexico|NMSA 45-5B-105|S|default|NMSA 24-7A-4|advance health-care directive|S|guardianship and conservatorship|NMSA 45-5
+NY|New York|GOL 5-1501B|N+2W|default|PHL 2981|health care proxy|2W|guardianship|Mental Hygiene Law art. 81
+NC|North Carolina|N.C.G.S. 32C-1-105|N|default|N.C.G.S. 32A-16|health care power of attorney|2W+N|guardianship|N.C.G.S. ch. 35A
+ND|North Dakota|N.D.C.C. 30.1-30-01|N|words|N.D.C.C. 23-06.5-05|health care directive|2W|N|guardianship and conservatorship|N.D.C.C. 30.1-28
+OH|Ohio|O.R.C. 1337.25|N|default|O.R.C. 1337.12|health care power of attorney|2W|N|guardianship|O.R.C. ch. 2111
+OK|Oklahoma|15 O.S. 1003|N|default|63 O.S. 3101.4|advance directive for health care|2W|guardianship and conservatorship|30 O.S. 1-101
+OR|Oregon|ORS 127.005|N|words|ORS 127.515|advance directive|2W|guardianship and conservatorship|ORS ch. 125
+PA|Pennsylvania|20 Pa.C.S. 5601|N+2W|default|20 Pa.C.S. 5452|health care power of attorney|2W|guardianship|20 Pa.C.S. ch. 55
+RI|Rhode Island|R.I. Gen. Laws 34-22-6.1|N|words|R.I. Gen. Laws 23-4.10-2|durable power of attorney for health care|2W|N|guardianship|R.I. Gen. Laws 33-15
+SC|South Carolina|S.C. Code 62-8-105|N+2W|default|S.C. Code 62-5-504|health care power of attorney|2W|guardianship and conservatorship|S.C. Code 62-5
+SD|South Dakota|SDCL 59-7-2.1|N|words|SDCL 34-12C-3|durable power of attorney for health care|2W|N|guardianship and conservatorship|SDCL 29A-5
+TN|Tennessee|T.C.A. 34-6-102|N|words|T.C.A. 68-11-1803|advance directive|2W|N|conservatorship|T.C.A. 34-3
+TX|Texas|Tex. Est. Code 751.0021|N|default|Tex. Health & Safety Code 166.154|medical power of attorney|2W|N|guardianship|Tex. Est. Code Title 3
+UT|Utah|Utah Code 75-9-105|N|default|Utah Code 75-2a-107|advance health care directive|1W|guardianship and conservatorship|Utah Code 75-5
+VT|Vermont|14 V.S.A. 4005|N+1W|default|18 V.S.A. 9703|advance directive|2W|guardianship|14 V.S.A. 3061
+VA|Virginia|Va. Code 64.2-1603|N|default|Va. Code 54.1-2983|advance medical directive|2W|guardianship and conservatorship|Va. Code 64.2-2000
+WA|Washington|RCW 11.125.050|N|2W|default|RCW 70.122.030|health care directive|2W|N|guardianship and conservatorship|RCW 11.130
+WV|West Virginia|W. Va. Code 39B-1-105|N|default|W. Va. Code 16-30-4|living will and medical power of attorney|2W+N|guardianship and conservatorship|W. Va. Code 44A
+WI|Wisconsin|Wis. Stat. 244.05|N|default|Wis. Stat. 155.10|power of attorney for health care|2W|guardianship|Wis. Stat. ch. 54
+WY|Wyoming|Wyo. Stat. 3-9-105|N|default|Wyo. Stat. 35-22-403|advance health care directive|2W|N|guardianship and conservatorship|Wyo. Stat. 3-2
