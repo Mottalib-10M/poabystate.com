@@ -34,7 +34,7 @@ const others = STATES.filter((s) => !PAGE_OF[s.code]).map((s) => s.name);
     <div class="mx-auto max-w-6xl px-4 pb-6 pt-6">
       <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
       <p class="mt-2 text-base text-white sm:text-lg" set:html={x.answer()} />
-      <p class="mt-2 text-sm text-white">Helping a parent or spouse whose memory is fading? <a href="#routes" class="font-semibold underline">Start with their situation ↓</a></p>
+      <p class="mt-2 text-sm text-white">Helping a parent or spouse after a stroke, or whose memory is fading? <a href="#routes" class="font-semibold underline">Start with their situation ↓</a></p>
       <div id="calculator" data-outil data-chrome class="hero-card mt-5 scroll-mt-20 px-1 [&_.rechner-mini]:my-0 [&_.rechner-mini]:border-0 [&_.rechner-mini]:shadow-none"><MiniSim client:load kind="sign" title="Who must be there when you sign?" idPrefix="home" /></div>
     </div>
   </section>
@@ -42,6 +42,7 @@ const others = STATES.filter((s) => !PAGE_OF[s.code]).map((s) => s.name);
   <nav id="routes" data-chrome aria-label="Three routes" class="scroll-mt-20 mb-8 grid gap-3 sm:grid-cols-3">
     {routes.map((r) => <a href={route(r.id, lang)} class="block rounded-lg border-l-4 border-flag bg-white px-4 py-3 shadow-sm hover:bg-accent-50"><span class="block font-semibold text-accent-700">{r.t} →</span><span class="text-sm text-navy-700">{r.d}</span></a>)}
   </nav>
+  <p class="mb-8 rounded-lg border-l-4 border-accent-500 bg-white px-4 py-3 text-navy-900 shadow-sm"><strong>Most families need two papers:</strong> one for money (a financial power of attorney) and one for health (a health care power of attorney). Both must be signed while the person still understands what they sign.</p>
   <Clamp text={x.resume} lang={lang} id="clamp-home" class="mb-8" />
   <article><Body html={x.body(h)} path={path} /></article>
   <section data-chrome class="bande-teinte mt-10 rounded-lg px-4 py-5">

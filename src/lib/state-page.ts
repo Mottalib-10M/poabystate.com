@@ -15,12 +15,12 @@ export function statePage(o: StateOpts): PageDef {
   return definePage({
     id: o.id, group: 'states', order: o.order, slug: o.id, nav: o.nav, card: o.card, title: o.title, description: o.description, h1: o.h1, intro: o.intro, resume: o.resume,
     ...lockedState(o.code), toolTitle: `Who must be there when you sign in ${s.name}?`,
-    body: (h) => `${o.before(h)}
+    body: (h) => `<h2>Next steps in ${s.name}</h2>
+<ol><li><strong>Get the form.</strong> ${s.poa.form ? `${s.name} prints a free statutory form in its law (${h.ext(s.poa.url, s.poa.cite + mirrorTag(s.poa.url))}); courts and legal aid offices publish copies.` : `${s.name} has no fill-in form in its law: a lawyer or a legal aid office drafts one from ${s.poa.cite}.`}</li><li><strong>Book the signing.</strong> Bring ${signLabel(s.poa.sign)}${!s.poa.sign.n ? ', and a notary anyway if banks or real estate are involved' : ''}. Many notaries can bring witnesses; ask when you book.</li><li><strong>Hand out copies.</strong> Keep the original safe, give the agent a copy, and show it to the banks before it is needed.</li></ol>
+${o.before(h)}
 <h2>${s.name} rules at a glance</h2>
 ${stateFacts(h, o.code)}
 ${o.after(h)}
-<h2>Next steps in ${s.name}</h2>
-<ol><li><strong>Get the form.</strong> ${s.poa.form ? `${s.name} prints a free statutory form in its law (${h.ext(s.poa.url, s.poa.cite + mirrorTag(s.poa.url))}); courts and legal aid offices publish copies.` : `${s.name} has no fill-in form in its law: a lawyer or a legal aid office drafts one from ${s.poa.cite}.`}</li><li><strong>Book the signing.</strong> Bring ${signLabel(s.poa.sign)}${!s.poa.sign.n ? ', and a notary anyway if banks or real estate are involved' : ''}. Many notaries can bring witnesses; ask when you book.</li><li><strong>Hand out copies.</strong> Keep the original safe, give the agent a copy, and show it to the banks before it is needed.</li></ol>
 ${h.mini('valid', { title: `Already signed one in ${s.name}? Check whether it still works`, defaults: { st: idx(o.code) }, locked: ['st'] })}
 <h2>${s.name} compared with its neighbors</h2>
 ${compareStates(h, [o.code, ...(NEIGHBORS[o.code] ?? [])], 'poa', `Financial power of attorney: ${s.name} and nearby states`)}`,

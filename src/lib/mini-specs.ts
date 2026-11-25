@@ -5,7 +5,9 @@ import { STATES, byIdx, signOf, signLabel, cap, peopleNeeded, notaryRequired, st
 import { usd, num, day } from './fmt';
 
 const stateOpts = STATES.map((s, i) => ({ value: String(i + 1), label: s.name }));
-const stateIn = (def = 5, label = 'State where the paper is signed'): MiniInput => ({ id: 'st', label, def, options: stateOpts });
+const stateIn = (def = 5, label = 'State where the paper is signed'): MiniInput => ({ id: 'st', label, def, options: def ? stateOpts : [{ value: '0', label: 'Choose your state' }, ...stateOpts] });
+// No state chosen yet: a general answer instead of another state's rule (naive testers, 2026-11-25).
+const pickFirst = (what: string) => ({ head: ['Choose your state above', 'Most states: a notary'] as [string, string], rows: [['Why it matters', `Each state sets its own rule for ${what}: a notary, witnesses, or both`], ['Safe default', 'Banks almost always expect a notary stamp, so plan for one'], ['Who can be a witness', 'Adults who are not the agent and gain nothing from the paper']] as Array<[string, string]> });
 const DOCS: Array<{ value: string; label: string; short: string; d: Doc }> = [
   { value: '1', label: 'Financial power of attorney', short: 'financial power of attorney', d: 'poa' },
   { value: '2', label: 'Health care directive (medical)', short: 'health care directive', d: 'hc' },
@@ -30,9 +32,10 @@ const readNote = (cite: string) => `Rule read on ${day(RETRIEVED)} in ${cite.rep
 const SPECS: Record<string, (lang: string) => MiniSpec> = {
   sign: () => ({
     title: 'Who must be there when you sign?', cta: 'Every state’s signing rules',
-    inputs: [stateIn(), docIn],
-    exemple: (v) => v.lk ? `Rules for ${byIdx(v.st).name}, ${DOCS[(v.doc || 1) - 1].short}` : `Example: ${byIdx(v.st).name}, ${DOCS[(v.doc || 1) - 1].short}. Not your state? Pick yours above`,
+    inputs: [stateIn(0), docIn],
+    exemple: (v) => !v.st ? 'No state chosen yet' : v.lk ? `Rules for ${byIdx(v.st).name}, ${DOCS[(v.doc || 1) - 1].short}` : `Example: ${byIdx(v.st).name}, ${DOCS[(v.doc || 1) - 1].short}. Not your state? Pick yours above`,
     run: (v, touched) => {
+      if (!v.st) return pickFirst(v.doc === 2 ? 'health care directives' : 'powers of attorney');
       const s = byIdx(v.st); const d = docOf(v.doc); const g = signOf(s, d);
       const law = d === 'poa' ? s.poa : s.hc;
       const rows: Array<[string, string]> = [
@@ -40,7 +43,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
         ['Witnesses', g.w === 0 ? 'None required' : g.or && g.n ? `${num(g.w)} (or a notary instead)` : num(g.w)],
         ['Fewest people to bring', g.or && g.n && g.w > 0 ? `${num(peopleNeeded(g))} (a notary), or ${num(g.w)} witnesses` : num(peopleNeeded(g))],
       ];
-      if (d === 'poa') rows.push(['Who can be a witness', 'Adults who are not the agent and gain nothing from the paper; ask the notary'], ['Still works if the signer can no longer decide?', s.poa.durable ? 'Yes, unless the document says otherwise' : 'Only if the document says so in writing']);
+      if (d === 'poa') rows.push(['Who can be a witness', 'Adults who are not the agent and gain nothing from the paper; ask the notary'], ['Still works if the signer can no longer decide?', s.poa.durable ? 'Yes, unless the document says otherwise' : 'Only if the paper says so: look for “not affected by later incapacity”']);
       else rows.push(['Name in this state', cap(s.hc.doc)], ['Who cannot witness', s.hc.limits.replace(/ombudsman/, 'ombudsman (the state’s nursing-home advocate)')]);
       return {
         head: [`${touched?.st || v.lk ? '' : 'Example state. '}${d === 'poa' ? 'Financial power of attorney' : 'Health care directive'} in ${s.name}: sign in front of`, cap(signLabel(g))],
@@ -63,7 +66,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       const ev: Event = (['none', 'incapacity', 'revoked', 'death', 'divorce'] as Event[])[(v.ev || 1) - 1];
       const r = stillValid(s, says, ev);
       return {
-        head: ['Can the agent still act?', r.valid ? (ev === 'none' ? 'Yes, for now' : 'Yes') : says === 'silent' && ev === 'incapacity' ? 'Probably not' : 'No'],
+        head: ['Can the agent still act?', r.valid ? (ev === 'none' ? (s.poa.durable || says === 'yes' ? 'Yes, valid today' : 'Valid today; check it says “durable”') : 'Yes') : says === 'silent' && ev === 'incapacity' ? 'Probably not' : 'No'],
         alert: r.valid ? undefined : ev === 'incapacity' ? 'Without a working power of attorney, the family has to ask a court for a guardian or conservator.' : undefined,
         go: !r.valid && ev === 'incapacity' ? ['How guardianship works →', '/en/guardianship/'] : undefined,
         rows: [['Why', r.why], ...(says === 'silent' ? [['Check the paper for', 'Words such as “not affected by later incapacity” or “durable”'] as [string, string]] : []), ['Keeps working by default here?', s.poa.durable ? 'Yes' : 'No: the paper must say so'], ['Uniform Power of Attorney Act state?', s.poa.upoaa ? `Yes (${s.poa.upoaa})` : 'No']],
@@ -73,20 +76,21 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
   }),
   route: () => ({
     title: 'Power of attorney or guardianship: which one fits?', cta: 'Guardianship and power of attorney compared',
-    inputs: [stateIn(5, 'State where the person lives'),
+    inputs: [stateIn(0, 'State where the person lives'),
       { id: 'cap', label: 'Can the person understand and sign a document today?', def: 2, options: [{ value: '1', label: 'Yes, clearly' }, { value: '2', label: 'Not sure, good and bad days' }, { value: '3', label: 'No' }] },
       { id: 'has', label: 'Papers already signed', def: 1, options: [{ value: '1', label: 'None' }, { value: '2', label: 'A financial power of attorney only' }, { value: '3', label: 'A health care directive only' }, { value: '4', label: 'Both' }] },
       { id: 'need', label: 'Decisions needed', def: 3, options: [{ value: '1', label: 'Money and property' }, { value: '2', label: 'Health care and where to live' }, { value: '3', label: 'Both money and health' }] }],
-    exemple: (v) => `${v.lk ? 'Rules for' : 'Example:'} ${byIdx(v.st).name}, a loved one with ${['', 'clear capacity', 'good and bad days', 'no capacity left'][v.cap || 2]} and ${['', 'no papers signed', 'only a financial power of attorney', 'only a health care directive', 'both papers signed'][v.has || 1]}`,
+    exemple: (v) => `${v.lk ? 'Rules for ' + byIdx(v.st).name + ', a' : 'Example: a'} loved one with ${['', 'clear capacity', 'good and bad days', 'no capacity left'][v.cap || 2]} and ${['', 'no papers signed', 'only a financial power of attorney', 'only a health care directive', 'both papers signed'][v.has || 1]}`,
     run: (v) => {
-      const s = byIdx(v.st);
+      if (!v.st && v.cap === 3) return { head: ['What to do', 'Ask a court to appoint someone'], alert: 'Nobody can sign a power of attorney for someone who has lost capacity: a court must appoint a decision-maker. Choose the state above for its name and law.', go: ['How guardianship works →', '/en/guardianship/'], rows: [] };
+      const s = byIdx(v.st || 1); const pick = !v.st;
       const money = v.need !== 2, health = v.need !== 1;
       const hasMoney = v.has === 2 || v.has === 4, hasHealth = v.has === 3 || v.has === 4;
       const gap = (money && !hasMoney) || (health && !hasHealth);
-      if (!gap) return { head: ['Another paper needed?', 'No: use the papers you have'], rows: [['Next step', v.cap === 2 ? 'Keep the signed papers at hand and ask the doctor to note capacity in the file; give the bank or the hospital a copy of the paper that covers what they decide.' : 'Give the bank a copy of the financial power and the doctor a copy of the health care directive; ask what certification they need.'], ['Court needed?', 'No, while the documents cover what is needed']], note: readNote(health ? s.hc.cite : s.poa.cite) };
-      const missing = [money && !hasMoney ? 'a financial power of attorney' : '', health && !hasHealth ? `${/^[aeiou]/i.test(s.hc.doc) ? 'an' : 'a'} ${s.hc.doc}` : ''].filter(Boolean).join(' and ');
-      if (v.cap === 1) return { head: ['What to do', 'Sign a power of attorney now'], rows: [['Missing', cap(missing)], ['Signing rule (financial POA)', cap(signLabel(s.poa.sign))], ['Signing rule (health care)', cap(signLabel(s.hc.sign))], ['Court needed?', 'No']], note: readNote(s.poa.cite) };
-      if (v.cap === 2) return { head: ['What to do', 'Ask a doctor first'], alert: 'A document signed without capacity can be set aside: ask the doctor to note capacity on the day of signing, or a lawyer to supervise.', rows: [['Missing', cap(missing)], ['If the doctor says yes', 'Sign now, with a notary present'], ['If not', `Ask the court to appoint someone (${s.g.term})`]], note: readNote(s.g.cite) };
+      if (!gap) return { head: ['Another paper needed?', 'No: your papers already cover this'], rows: [['Next step', v.cap === 2 ? 'Keep the signed papers at hand and ask the doctor to note capacity in the file; give the bank or the hospital a copy of the paper that covers what they decide.' : 'Give the bank a copy of the financial power and the doctor a copy of the health care directive; ask what certification they need.'], ['Court needed?', 'No, while the documents cover what is needed']], note: pick ? undefined : readNote(health ? s.hc.cite : s.poa.cite) };
+      const missing = [money && !hasMoney ? 'a financial power of attorney' : '', health && !hasHealth ? (pick ? 'a health care power of attorney' : `${/^[aeiou]/i.test(s.hc.doc) ? 'an' : 'a'} ${s.hc.doc}`) : ''].filter(Boolean).join(' and ');
+      if (v.cap === 1) return { head: ['What to do', 'Sign a power of attorney now'], rows: pick ? [['Missing', cap(missing)], ['Signing rule', 'Choose the state above to see who must be there'], ['Court needed?', 'No']] : [['Missing', cap(missing)], ['Signing rule (financial power of attorney)', cap(signLabel(s.poa.sign))], ['Signing rule (health care)', cap(signLabel(s.hc.sign))], ['Court needed?', 'No']], note: pick ? undefined : readNote(s.poa.cite) };
+      if (v.cap === 2) return { head: ['What to do', 'Ask a doctor first'], alert: 'A document signed without capacity can be set aside: ask the doctor to note capacity on the day of signing, or a lawyer to supervise.', rows: [['Missing', cap(missing)], ['If the doctor says yes', 'Sign now, with a notary present'], ['If not', pick ? 'Ask the court to appoint someone (guardianship)' : `Ask the court to appoint someone (${s.g.term})`]], note: pick ? undefined : readNote(s.g.cite) };
       return { head: ['What to do', `Ask a court for ${s.g.term}`], alert: 'Nobody can sign a power of attorney for someone who has lost capacity: a court must appoint a decision-maker.', go: ['How guardianship works →', '/en/guardianship/'], rows: [['Missing', cap(missing)], ['Court', `Probate or family court of the county where the person lives (${s.name})`], ['Law', s.g.cite]], note: readNote(s.g.cite) };
     },
   }),

@@ -5,7 +5,7 @@ export interface NavLink { href: string; label: string } export interface NavCat
 const CORE: Record<string, string> = { home: 'Power of attorney by state', method: 'How we read the laws', about: 'About', widget: 'Embed the signing checker', contact: 'Contact', editorial: 'Editorial policy', privacy: 'Privacy', terms: 'Legal notice', cookies: 'Cookies' };
 export const GROUPS: Array<{ id: Group; label: string }> = [
   { id: 'poa', label: 'Power of attorney' },
-  { id: 'states', label: 'POA by state' },
+  { id: 'states', label: 'Power of attorney by state' },
   { id: 'directives', label: 'Advance directives' },
   { id: 'guardianship', label: 'Guardianship' },
 ];

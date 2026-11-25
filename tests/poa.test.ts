@@ -74,3 +74,13 @@ describe('calculators', () => {
     }
   });
 });
+
+describe('no state chosen yet', () => {
+  it('gives a general answer, never another state’s rule', () => {
+    expect(getSpec('sign', 'en').run({ st: 0, doc: 1 }, {}).head[0]).toBe('Choose your state above');
+    for (const cap of [1, 2, 3]) {
+      const r = getSpec('route', 'en').run({ st: 0, cap, has: 1, need: 3 }, {});
+      expect(JSON.stringify(r)).not.toMatch(/Alabama|Ala\. Code/);
+    }
+  });
+});
