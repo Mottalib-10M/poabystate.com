@@ -7,7 +7,7 @@ export default definePage({
   title: 'Power of Attorney With Dementia 2026: Capacity and Timing',
   description: 'Power of attorney with dementia in 2026: when a person with dementia can still sign, how capacity is judged, what to sign first, and when court is needed.',
   h1: 'Power of attorney with dementia: is it too late?',
-  intro: `A <strong>power of attorney with dementia</strong> is valid if the person understood it when signing. A diagnosis alone does not remove capacity, and in ${n(N.durable())} of ${n(N_STATES)} jurisdictions the power stays in force as the illness progresses.`,
+  intro: `A <strong>power of attorney with dementia</strong> is valid if the person understood it when signing. A diagnosis alone does not remove capacity, and in ${n(N.durable())} of the 50 states and DC the power stays in force as the illness progresses.`,
   resume: `Families often realize the need for a power of attorney right after a diagnosis of Alzheimer’s disease or another dementia, and wonder whether it is already too late. The law asks a narrow question: at the moment of signing, did the person understand the nature of the document, what powers it gives, who the agent is and, broadly, what property is involved? People in the early and middle stages of dementia often can, especially on good days and with time to explain. A diagnosis is not a finding of incapacity. What matters is to sign as early as possible, to have the person’s capacity assessed and noted, ideally by the treating physician near the signing date, and to make sure the document is durable so that it keeps working as the illness advances.`,
   tool: 'route',
   body: (h) => `

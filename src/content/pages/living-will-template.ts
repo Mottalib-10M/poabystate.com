@@ -7,7 +7,7 @@ export default definePage({
   title: 'Living Will Template 2026: Clauses That Hold Up, Outline',
   description: 'Living will template for 2026: the clauses a valid living will contains, the choices on life support and comfort care, and the signing rule of each state.',
   h1: 'Living will template: the clauses a valid one needs',
-  intro: `A <strong>living will template</strong> is only as good as its match with your state’s statute. ${n(STATES.filter((s) => s.hc.form).length)} of the ${n(N_STATES)} jurisdictions publish an official form we link; elsewhere, the outline below follows the common statutory model.`,
+  intro: `A <strong>living will template</strong> is only as good as its match with your state’s statute. ${n(STATES.filter((s) => s.hc.form).length)} of the 50 states and DC publish an official form we link; elsewhere, the outline below follows the common statutory model.`,
   resume: `Generic living will templates abound, many behind an e-mail sign-up. A template is fine if it contains what your state’s statute expects and is signed the way the statute says. The parts that matter are: a clear statement that you are of sound mind and signing voluntarily; the conditions in which the instructions apply; your choice for each treatment, ideally initialed; a statement about artificial nutrition and hydration, which several states treat separately; your wishes on pain relief; optional organ donation; and the signature block with the witness statements the statute requires, including the declarations that the witnesses are not relatives, heirs or care providers where your state demands it. Missing witness declarations are the commonest reason a homemade document is questioned.`,
   tool: 'sign', toolDefaults: { doc: 2 },
   body: (h) => `

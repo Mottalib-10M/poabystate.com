@@ -7,7 +7,7 @@ export default definePage({
   title: 'Guardianship and Conservatorship 2026: Person vs Property',
   description: 'Guardianship and conservatorship in 2026: how states split decisions on the person and the property, the uniform act behind it, and what each role does.',
   h1: 'Guardianship and conservatorship: the person and the property',
-  intro: `<strong>Guardianship and conservatorship</strong> split one protective case in two: decisions about the person, and management of property. ${n(STATES.filter((s) => / and /.test(s.g.term)).length)} jurisdictions name both roles in their statute.`,
+  intro: `<strong>Guardianship and conservatorship</strong> split one protective case in two: decisions about the person, and management of property. ${n(STATES.filter((s) => / and /.test(s.g.term)).length)} states name both roles in their statute.`,
   resume: `The split between guardian and conservator comes from the Uniform Probate Code and its successor, the 2017 Uniform Guardianship, Conservatorship and Other Protective Arrangements Act. The guardian decides where the person lives, consents to medical care, arranges services and stays in contact; the conservator takes charge of money and property and accounts for it. The same person can hold both roles, or the court can appoint a relative as guardian and a professional fiduciary as conservator. Other states use different words for the same split, such as guardian of the person and guardian of the estate or property, while California uses conservator for both and Louisiana uses interdiction and curatorship. Whatever the label, modern statutes require a person-centered plan, the least restrictive order, and limits written into the order.`,
   tool: 'route',
   body: (h) => `

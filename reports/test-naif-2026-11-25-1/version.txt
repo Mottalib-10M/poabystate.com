@@ -1,0 +1,1 @@
+aucun commit (tour avant git init)

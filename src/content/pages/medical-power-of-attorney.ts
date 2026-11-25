@@ -7,7 +7,7 @@ export default definePage({
   title: 'Medical Power of Attorney 2026: Witness Rules in Every State',
   description: 'Medical power of attorney in 2026: what the agent can decide, its name in each state, the witness and notary rule of all 50 states and DC, and free forms.',
   h1: 'Medical power of attorney: the health care agent in each state',
-  intro: `A <strong>medical power of attorney</strong> names the person who speaks to doctors when you cannot. ${n(N.hcTwoW())} of the ${n(N_STATES)} jurisdictions ask for two witnesses; pick your state to see its exact rule and name.`,
+  intro: `A <strong>medical power of attorney</strong> names the person who speaks to doctors when you cannot. ${n(N.hcTwoW())} of the 50 states and DC ask for two witnesses; pick your state to see its exact rule and name.`,
   resume: `The medical power of attorney goes by a different name almost everywhere: health care proxy in New York and Massachusetts, patient advocate designation in Michigan, health care surrogate designation in Florida, advance health care directive in California, where it is combined with treatment instructions. Whatever the label, it does one thing: it appoints an agent who can consent to or refuse treatment, choose doctors and facilities, and see medical records once the principal can no longer decide. It is separate from the financial power of attorney in nearly every state, signed under the health care statute and witnessed under stricter rules, because the people most likely to be present at the bedside, relatives, heirs and hospital staff, are the ones the law keeps from witnessing.`,
   tool: 'sign', toolDefaults: { doc: 2 },
   body: (h) => `

@@ -3,7 +3,7 @@ import { STATES, st, signLabel, cap, count, notaryRequired, PAGE_OF, RETRIEVED, 
 import { day, num } from './fmt';
 import type { Helpers } from './page-types';
 
-/** One row per jurisdiction for a document: state, how to sign, and the statute. */
+/** One row per state for a document: state, how to sign, and the statute. */
 export function allStatesTable(h: Helpers, d: Doc, caption: string) {
   const rows = STATES.map((s) => {
     const law = d === 'poa' ? s.poa : s.hc;
@@ -37,7 +37,7 @@ export function compareStates(h: Helpers, codes: string[], d: Doc, caption: stri
     return [PAGE_OF[c] ? h.a(PAGE_OF[c], s.name) : s.name, cap(signLabel(d === 'poa' ? s.poa.sign : s.hc.sign)), d === 'poa' ? (s.poa.durable ? 'Yes' : 'Only if it says so') : cap(s.hc.doc)];
   }), caption);
 }
-/** Counts used in the text: how many jurisdictions require what. */
+/** Counts used in the text: how many states require what. */
 export const N = {
   poaNotary: () => count('poa', notaryRequired),
   poaWitness: () => count('poa', (g: Sign) => g.w > 0 && !(g.or && g.n)),

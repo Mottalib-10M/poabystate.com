@@ -7,7 +7,7 @@ export default definePage({
   title: 'General Power of Attorney Form 2026: Statutory Forms, States',
   description: 'General power of attorney form for 2026: which states print a free statutory form, what each section grants, how to sign it and what a DIY signing costs.',
   h1: 'General power of attorney form: the statutory form of your state',
-  intro: `A <strong>general power of attorney form</strong> hands an agent all your financial affairs. ${n(N.statForm())} jurisdictions print their own statutory form in the code: use it where it exists, because banks there know it.`,
+  intro: `A <strong>general power of attorney form</strong> hands an agent all your financial affairs. ${n(N.statForm())} states print their own statutory form in the code: use it where it exists, because banks there know it.`,
   resume: `A general power of attorney covers every financial matter the principal could handle personally: banking, real estate, taxes, investments, benefits, claims and business. The cleanest way to write one is the statutory form of your state, a form printed in the statute with a list of subjects the principal initials. It costs nothing, it is written in the words the law uses, and in states that adopted the Uniform Power of Attorney Act a person who refuses a properly signed statutory form can be ordered to accept it and pay the agent’s legal fees. Where no statutory form exists, a general form must still name the agent, list the powers or refer to the statutory subjects, say whether it is durable and when it takes effect, and be signed before the notary or witnesses your state demands.`,
   tool: 'diy',
   body: (h) => {

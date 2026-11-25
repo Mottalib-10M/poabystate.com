@@ -7,7 +7,7 @@ export default definePage({
   title: 'Power of Attorney Notarized? 2026 Rules by State, Witnesses',
   description: 'Does a power of attorney need to be notarized in 2026? The notary and witness rule of all 50 states and DC, who cannot witness, and when banks still ask.',
   h1: 'Does a power of attorney need to be notarized?',
-  intro: `Does a <strong>power of attorney need to be notarized</strong>? In ${n(N.poaNotary())} of the ${n(N_STATES)} jurisdictions, yes for a financial power; in ${n(N.poaEither())} a notary or witnesses will do. Choose your state below.`,
+  intro: `Does a <strong>power of attorney need to be notarized</strong>? For a financial power, yes in most states, and banks expect a notary stamp even where the law does not. Choose your state below to see its exact rule.`,
   resume: `The notary question has three possible answers, and they differ for a financial power of attorney and for a health care document signed the same afternoon. Some statutes require the principal’s signature to be acknowledged before a notary public; some require one or two adult witnesses; some require both; a few, such as states that adopted the Uniform Power of Attorney Act without change, require only the principal’s signature and treat notarization as a strong recommendation, because a notarized signature is presumed genuine. Even where the statute is silent, practice is not: a county recorder will not record a deed signed by an agent whose power is not notarized, and many banks refuse an unnotarized document. So the safe rule everywhere is to notarize a financial power of attorney, and to add witnesses where your state asks for them.`,
   tool: 'sign',
   body: (h) => `
@@ -17,7 +17,7 @@ ${allStatesTable(h, 'poa', 'Financial power of attorney: signing rule of every s
 <h2>Who can be a witness</h2>
 <p>Statutes that ask for witnesses usually exclude the agent, and often the agent’s spouse or relatives, and sometimes anyone who would inherit from the principal. The notary is normally allowed to act as one of the witnesses only if the statute says so; when in doubt, bring two disinterested adults in addition to the notary.</p>
 <h2>Health care documents follow other rules</h2>
-<p>A ${h.a('medical-power-of-attorney', 'medical power of attorney')} or ${h.a('living-will', 'living will')} is governed by the state’s health care decisions law. ${n(N.hcTwoW())} jurisdictions ask for two witnesses, with stricter limits on who may sign as witness (often not a relative, an heir or an employee of the treating facility); ${n(N.hcNotaryOk())} accept or require a notary.</p>
+<p>A ${h.a('medical-power-of-attorney', 'medical power of attorney')} or ${h.a('living-will', 'living will')} is governed by the state’s health care decisions law. ${n(N.hcTwoW())} states ask for two witnesses, with stricter limits on who may sign as witness (often not a relative, an heir or an employee of the treating facility); ${n(N.hcNotaryOk())} accept or require a notary.</p>
 ${h.mini('sign', { title: 'Check a health care directive', defaults: { doc: 2 } })}
 <h2>Remote and electronic notarization</h2>
 <p>Most states now allow remote online notarization through an audio-video platform, and several allow electronic signatures on a power of attorney. The rules on witnesses do not disappear online: a state that wants two witnesses wants them on the call or in the room, so check before using an online notary service.</p>

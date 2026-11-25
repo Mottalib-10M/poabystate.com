@@ -7,7 +7,7 @@ export default definePage({
   title: 'Power of Attorney: How to Get One in 2026, Steps and Cost',
   description: 'How to get power of attorney in 2026: choose the agent, fill in your state form, sign before the right witnesses or notary, and estimate what signing costs.',
   h1: 'How to get power of attorney, step by step',
-  intro: `<strong>How to get power of attorney</strong>: the person who wants help signs the document; you cannot sign it for them. In ${n(N.poaNotary())} of the ${n(N_STATES)} jurisdictions a notary is required, and the checker below gives the cost of the signing.`,
+  intro: `<strong>How to get power of attorney</strong>: the person who wants help signs the document; you cannot sign it for them. In ${n(N.poaNotary())} of the 50 states and DC a notary is required, and the checker below gives the cost of the signing.`,
   resume: `People often ask how to “get” power of attorney over a parent, as if it were something an office issues. It is the reverse: power of attorney is given by the principal, the person whose affairs will be handled, to an agent they choose. Nobody can apply for it on someone else’s behalf, and no court is involved while the principal can still understand and sign. The steps are always the same: choose the agent and a backup, choose the powers, fill in a form that follows the state’s statute, sign it with the notary or witnesses the statute requires, then hand copies to the agent and to the banks that will rely on it. If the principal can no longer understand what they are signing, a power of attorney is no longer possible and the family must ask a court for guardianship or conservatorship instead.`,
   tool: 'diy',
   body: (h) => `
@@ -16,7 +16,7 @@ export default definePage({
 <h2>Step 2: pick the agent, a successor and the powers</h2>
 <p>The agent should be someone organized and trusted with money, ideally living nearby. Naming a successor agent avoids a court case if the first agent dies or resigns. Then decide the scope: a ${h.a('general-power-of-attorney-form', 'general power')} over all financial matters, or a ${h.a('limited-power-of-attorney', 'limited power')} for one sale or one account. Health decisions go in a separate ${h.a('medical-power-of-attorney', 'medical power of attorney')} in most states.</p>
 <h2>Step 3: use the state’s form</h2>
-<p>${n(N.statForm())} jurisdictions print a statutory form in their code. A statutory form has one big advantage: banks in that state know it, and several statutes penalize a third party that refuses a valid statutory form without a reason. Where the state has no form, a lawyer’s draft or a careful template that follows the statute does the same job.</p>
+<p>${n(N.statForm())} states print a statutory form in their code. A statutory form has one big advantage: banks in that state know it, and several statutes penalize a third party that refuses a valid statutory form without a reason. Where the state has no form, a lawyer’s draft or a careful template that follows the statute does the same job.</p>
 <h2>How to get power of attorney signed correctly</h2>
 <p>This is where most homemade documents fail. Some states want a notary, some two witnesses, some both, and the witnesses usually cannot be the agent or the agent’s spouse. The signing checker on the ${h.a('does-power-of-attorney-need-to-be-notarized', 'notary page')} gives your state’s rule; the cost calculator above adds what the signing will cost you.</p>
 ${h.mini('sign', { title: 'Your state’s signing rule' })}

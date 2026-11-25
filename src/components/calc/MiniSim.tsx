@@ -46,7 +46,7 @@ export default function MiniSim({ kind, lang = 'en', href, title, idPrefix = 'm'
   const spec = getSpec(kind, lang);
   const [v, setV] = useState<Record<string, number>>(() => Object.fromEntries(spec.inputs.map((i) => [i.id, defaults[i.id] ?? i.def])));
   const [touched, setTouched] = useState<Record<string, boolean>>(() => (saisiParLeLecteur ? Object.fromEntries(spec.inputs.map((i) => [i.id, true])) : {}));
-  const out = useMemo(() => spec.run(v, touched), [v, spec, touched]);
+  const out = useMemo(() => spec.run({ ...v, lk: locked.includes('st') ? 1 : 0 }, touched), [v, spec, touched, locked]);
   // poabystate.com: the reader's state follows them from page to page (per-viewer convenience, never required).
   const KEY = 'poabystate-st';
   const memo = spec.inputs.some((i) => i.id === 'st') && !locked.includes('st') && defaults.st === undefined;
@@ -89,7 +89,7 @@ export default function MiniSim({ kind, lang = 'en', href, title, idPrefix = 'm'
           )}
         </form>
         <div aria-live="polite" className="rounded-lg bg-accent-50 p-4">
-          <MentionExemple lang={lang} touched={touched} modifiables={visibles.length} suppose={exemple ?? exempleSuppose(spec.exemple, v)} />
+          <MentionExemple lang={lang} touched={touched} modifiables={visibles.length} aide={visibles.every((i) => i.options) ? 'change the answers above to see your own result' : undefined} suppose={exemple ?? exempleSuppose(spec.exemple, { ...v, lk: locked.includes('st') ? 1 : 0 })} />
           <p className="text-sm font-medium text-navy-600">{out.head[0]}</p>
           <p className="tabular-nums mt-1 text-[2.1rem] font-bold leading-tight text-accent-500 [overflow-wrap:anywhere]">{out.head[1]}</p>
           {out.alert && <p data-alerte role="note" className="mt-2 border-l-4 border-amber-500 pl-2 text-sm font-semibold text-navy-900">{out.alert}</p>}

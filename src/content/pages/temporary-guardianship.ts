@@ -8,7 +8,7 @@ export default definePage({
   title: 'Temporary Guardianship 2026: Emergency Limits by State',
   description: 'Temporary guardianship in 2026: when a court appoints an emergency guardian within days, the maximum length set in each state, and the next steps to take.',
   h1: 'Temporary guardianship: an emergency appointment',
-  intro: `A <strong>temporary guardianship</strong> lets a court appoint a guardian within days when waiting for a full hearing would cause harm. ${n(N.emergency())} jurisdictions in our data set a maximum length in the statute; pick yours for the end date.`,
+  intro: `A <strong>temporary guardianship</strong> lets a court appoint a guardian within days when waiting for a full hearing would cause harm. ${n(N.emergency())} states in our data set a maximum length in the statute; pick yours for the end date.`,
   resume: `Emergencies do not wait for the weeks a full guardianship takes: a hospital needs consent to surgery, a bank account is being drained, an elderly person is about to be evicted or moved against their interest. Every state allows an emergency or temporary appointment, sometimes without prior notice to the person, on a showing of immediate risk of substantial harm and no one else with authority to act. The powers are limited to the emergency, and the appointment is short: statutes set limits ranging from a few days to several months, with extensions for cause, and require a prompt hearing if the person objects. A temporary guardianship is almost always a bridge to a full guardianship petition, which should be filed at the same time. For children, a parent can often avoid court with a power of attorney for a minor.`,
   tool: 'emerg',
   body: (h) => {

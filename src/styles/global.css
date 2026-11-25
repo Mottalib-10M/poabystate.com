@@ -152,3 +152,4 @@ main td[data-long] { text-align: left; }
 .pied-sombre a:hover { text-decoration: underline; }
 /* A closed fold keeps no box: its fields would otherwise be measured below the card (check-contraste, 2026-11-25). */
 .rechner-mini details:not([open]) > div { display: none; }
+.rechner-mini td { -webkit-hyphens: manual; hyphens: manual; }

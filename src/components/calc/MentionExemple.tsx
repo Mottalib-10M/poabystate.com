@@ -13,14 +13,14 @@
  */
 import { libellesTrame, resultatExemple } from '../../lib/libelles-trame';
 
-interface Props { lang?: string; touched?: Record<string, boolean>; className?: string; suppose?: string; modifiables?: number }
+interface Props { lang?: string; touched?: Record<string, boolean>; className?: string; suppose?: string; modifiables?: number; aide?: string }
 
-export default function MentionExemple({ lang, touched, className = '', suppose, modifiables }: Props) {
+export default function MentionExemple({ lang, touched, className = '', suppose, modifiables, aide }: Props) {
   if (modifiables === 0 || !resultatExemple(touched)) return null;
   const l = libellesTrame(lang);
   return (
     <p data-exemple className={`mb-2 rounded-md border border-amber-300 bg-amber-50 px-2 py-1 text-xs leading-snug text-amber-900 ${className}`}>
-      <strong className="font-semibold">{suppose?.trim() || l.exemple}</strong> — {l.exempleAide}
+      <strong className="font-semibold">{suppose?.trim() || l.exemple}</strong> — {aide ?? l.exempleAide}
     </p>
   );
 }

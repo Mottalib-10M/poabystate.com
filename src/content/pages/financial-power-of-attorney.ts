@@ -5,9 +5,9 @@ export default definePage({
   id: 'financial-power-of-attorney', group: 'poa', order: 50, slug: 'financial-power-of-attorney',
   nav: 'Financial power of attorney', card: 'Bank accounts, bills, taxes and property: what the agent may do and how to sign it.',
   title: 'Financial Power of Attorney 2026: Powers, Signing and Duties',
-  description: 'Financial power of attorney in 2026: the powers it can grant, the hot powers that need express words, how to sign it in your state and the agent\'s duties.',
+  description: 'Financial power of attorney in 2026: the powers it can grant, the big powers that need express words, how to sign it in your state and the agent\'s duties.',
   h1: 'Financial power of attorney: what the agent may do with your money',
-  intro: `A <strong>financial power of attorney</strong> lets an agent pay bills, run bank accounts, file taxes and sell property for you. ${n(N.upoaa())} of the ${n(N_STATES)} jurisdictions follow the Uniform Power of Attorney Act; check yours below.`,
+  intro: `A <strong>financial power of attorney</strong> lets an agent pay bills, run bank accounts, file taxes and sell property for you. ${n(N.upoaa())} of the 50 states and DC follow the Uniform Power of Attorney Act; check yours below.`,
   resume: `The financial power of attorney is the document families need most often and draft most carelessly. It gives an agent authority over property and money: bank and brokerage accounts, bills, benefits, insurance claims, tax returns, real estate, business interests and lawsuits. Under the Uniform Power of Attorney Act, a short reference to a subject in the document, such as “banks and other financial institutions”, brings in a list of detailed powers written in the statute, so the document can stay short. A few powers, called hot powers, are never implied and must be written out: making gifts, changing a beneficiary, creating or changing a trust and similar acts that could shift the principal’s estate to someone else. The agent becomes a fiduciary, bound to act in the principal’s interest and to keep records.`,
   tool: 'sign',
   body: (h) => `

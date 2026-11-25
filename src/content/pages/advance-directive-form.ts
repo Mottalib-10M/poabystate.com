@@ -7,7 +7,7 @@ export default definePage({
   title: 'Advance Directive Form 2026: Free Official Forms by State',
   description: 'Advance directive form for 2026: where each state publishes its free official form, who may witness it, when a notary is needed and what to do once signed.',
   h1: 'Advance directive form: the official form of your state',
-  intro: `An <strong>advance directive form</strong> records your treatment wishes and names a health care agent. ${n(STATES.filter((s) => s.hc.form).length)} of the ${n(N_STATES)} jurisdictions have an official form linked here, free and without registration.`,
+  intro: `An <strong>advance directive form</strong> records your treatment wishes and names a health care agent. ${n(STATES.filter((s) => s.hc.form).length)} of the 50 states and DC have an official form linked here, free and without registration.`,
   resume: `“Advance directive” is the umbrella term for the documents that speak for you when you cannot: a living will with instructions about life-sustaining treatment, a health care power of attorney or proxy naming an agent, and in some states a combined form that does both. The federal Patient Self-Determination Act requires hospitals, nursing homes and home health agencies that take Medicare or Medicaid to ask adult patients whether they have one and to give information about the state’s law, which is why many people first meet the form at admission. The best form to use is the one your state prints in its statute or publishes through its health department, attorney general or bar association: it matches the state’s wording, and doctors there recognize it. Out-of-state forms are often honored but can raise questions.`,
   tool: 'sign', toolDefaults: { doc: 2 },
   body: (h) => `
@@ -16,7 +16,7 @@ ${h.table(['State', 'Name of the document', 'Sign before', 'Official form'], STA
 <h2>What an advance directive form contains</h2>
 <ul><li>Appointment of a health care agent and one or two alternates.</li><li>Instructions on life-sustaining treatment, artificial nutrition and hydration, pain relief.</li><li>Organ and tissue donation choices, in many state forms.</li><li>Choice of primary physician, and sometimes burial or autopsy instructions.</li><li>Signature, date, witnesses or notary.</li></ul>
 <h2>Signing the advance directive form</h2>
-<p>${n(N.hcTwoW())} jurisdictions require two witnesses, usually with restrictions on relatives, heirs and health care staff; ${n(N.hcNotaryOk())} allow or require a notary. A few require nothing beyond your signature.</p>
+<p>${n(N.hcTwoW())} states require two witnesses, usually with restrictions on relatives, heirs and health care staff; ${n(N.hcNotaryOk())} allow or require a notary. A few require nothing beyond your signature.</p>
 ${h.mini('sign', { title: 'Your state’s signing rule for the directive', defaults: { doc: 2 } })}
 <h2>After signing</h2>
 <p>Give copies to your agent, your doctor and your hospital, and keep the original where it can be found quickly, not in a safe deposit box. Some states run an advance directive registry. Review the form after a diagnosis, a divorce or the death of your agent. For a mental health crisis, see the ${h.a('psychiatric-advance-directive', 'psychiatric advance directive')}.</p>`,

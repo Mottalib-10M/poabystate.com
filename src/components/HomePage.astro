@@ -22,7 +22,7 @@ const h = helpers();
 const sources = x.sources.map(([name, url]) => ({ name, url }));
 const jsonLd = [websiteSchema(lang), organizationSchema(lang), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), faqSchema(x.faqs, lang)];
 const routes = [
-  { t: 'You or your parent can still sign', d: 'Name someone you trust now: the steps, the form and who must be there.', id: 'how-to-get-power-of-attorney' },
+  { t: 'Your parent, spouse or you can still sign', d: 'Name someone you trust now: the steps, the form and who must be there.', id: 'how-to-get-power-of-attorney' },
   { t: 'Memory is fading', d: 'Good and bad days: check capacity first, then sign.', id: 'power-of-attorney-with-dementia' },
   { t: 'They can no longer sign', d: 'Only a court can name someone: compare the two routes.', id: 'guardianship-vs-power-of-attorney' },
 ];
@@ -34,11 +34,12 @@ const others = STATES.filter((s) => !PAGE_OF[s.code]).map((s) => s.name);
     <div class="mx-auto max-w-6xl px-4 pb-6 pt-6">
       <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
       <p class="mt-2 text-base text-white sm:text-lg" set:html={x.answer()} />
+      <p class="mt-2 text-sm text-white">Helping a parent or spouse whose memory is fading? <a href="#routes" class="font-semibold underline">Start with their situation ↓</a></p>
       <div id="calculator" data-outil data-chrome class="hero-card mt-5 scroll-mt-20 px-1 [&_.rechner-mini]:my-0 [&_.rechner-mini]:border-0 [&_.rechner-mini]:shadow-none"><MiniSim client:load kind="sign" title="Who must be there when you sign?" idPrefix="home" /></div>
     </div>
   </section>
   <p class="mb-6 mt-1 text-sm text-navy-700">Independent site, not a law firm, sells nothing · statutes read on {day(RETRIEVED)} by the publisher, {AUTHOR_NAME} · <a href={route('method', lang)} class="underline">How we read the laws</a> · <a href={route('about', lang)} class="underline">About this site</a></p>
-  <nav data-chrome aria-label="Three routes" class="mb-8 grid gap-3 sm:grid-cols-3">
+  <nav id="routes" data-chrome aria-label="Three routes" class="scroll-mt-20 mb-8 grid gap-3 sm:grid-cols-3">
     {routes.map((r) => <a href={route(r.id, lang)} class="block rounded-lg border-l-4 border-flag bg-white px-4 py-3 shadow-sm hover:bg-accent-50"><span class="block font-semibold text-accent-700">{r.t} →</span><span class="text-sm text-navy-700">{r.d}</span></a>)}
   </nav>
   <Clamp text={x.resume} lang={lang} id="clamp-home" class="mb-8" />
@@ -48,6 +49,6 @@ const others = STATES.filter((s) => !PAGE_OF[s.code]).map((s) => s.name);
     <ul class="grid grid-cols-2 gap-2 text-sm sm:grid-cols-3 lg:grid-cols-4">
       {statePages.map((p) => <li><a href={route(p.id, lang)} class="font-medium text-accent-700 underline-offset-2 hover:underline">{p.nav}</a></li>)}
     </ul>
-    <p class="mt-3 text-sm text-navy-700">Every other jurisdiction ({others.length}) is in the tables above and in the checker, with its statute.</p>
+    <p class="mt-3 text-sm text-navy-700">Every other state ({others.length}) is in the tables above and in the checker, with its statute.</p>
   </section>
 </PageLayout>

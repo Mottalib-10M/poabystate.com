@@ -8,7 +8,7 @@ export default definePage({
   title: 'Durable Power of Attorney 2026: Rules in All 50 States',
   description: 'A durable power of attorney keeps working after the principal loses capacity. Which states make every POA durable by default and which need the words, 2026.',
   h1: 'Durable power of attorney: when it keeps working after incapacity',
-  intro: `A <strong>durable power of attorney</strong> is one that survives the principal’s loss of capacity. In ${n(N.durable())} of the ${n(N_STATES)} jurisdictions it is durable unless it says otherwise; elsewhere the document must say so in words.`,
+  intro: `A <strong>durable power of attorney</strong> is one that survives the principal’s loss of capacity. In ${n(N.durable())} of the 50 states and DC it is durable unless it says otherwise; elsewhere the document must say so in words.`,
   resume: `The word “durable” answers one question: what happens to the agent’s authority the day the person who signed can no longer understand their own affairs. Under the old common law, an agent’s power died with the principal’s capacity, which is precisely the moment a family needs it most. Every state has since changed that rule, but in two different ways. States that adopted the Uniform Power of Attorney Act, and a few others, presume that every power of attorney is durable, so a document that says nothing keeps working. The remaining states still require a sentence such as “this power of attorney shall not be affected by subsequent disability or incapacity of the principal”. A document signed in one state and used in another is judged by the law of the state where it was signed, which is why the checker asks for that state.`,
   tool: 'valid',
   body: (h) => `

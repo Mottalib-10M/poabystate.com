@@ -7,7 +7,7 @@ export default definePage({
   title: 'Five Wishes Documents 2026: What They Cover, Where Valid',
   description: 'Five Wishes documents in 2026: what the national form covers, the states where it meets the legal requirements, and when to use your state form instead.',
   h1: 'Five Wishes documents: the plain-language advance directive',
-  intro: `<strong>Five Wishes</strong> is a widely used advance directive written in everyday language by the nonprofit Aging with Dignity. It must still be signed under your state’s rules: two witnesses in ${n(N.hcTwoW())} of ${n(N_STATES)} jurisdictions.`,
+  intro: `<strong>Five Wishes</strong> is a widely used advance directive written in everyday language by the nonprofit Aging with Dignity. It must still be signed under your state’s rules: two witnesses in ${n(N.hcTwoW())} of the 50 states and DC.`,
   resume: `Five Wishes asks five questions instead of quoting statutes: who you want to make care decisions when you cannot; the kind of medical treatment you want or do not want; how comfortable you want to be; how you want people to treat you; and what you want your loved ones to know. The first two wishes do the legal work of a health care power of attorney and a living will; the other three are personal and spiritual, and many families value them most. The document is accepted as a legal advance directive in most states, but a few states require their own statutory form or specific wording, so residents there attach the state form. It is sold by its publisher, often in bulk through hospitals and employers; the state’s official form, by contrast, is free.`,
   tool: 'sign', toolDefaults: { doc: 2 }, toolTitle: 'How your directive must be signed',
   body: (h) => `

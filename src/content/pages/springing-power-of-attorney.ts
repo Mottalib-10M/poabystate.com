@@ -7,7 +7,7 @@ export default definePage({
   title: 'Springing Power of Attorney 2026: Trigger, Proof, Pitfalls',
   description: 'Springing power of attorney in 2026: how it starts on incapacity, the proof banks ask for, states that limit springing powers, and why many avoid them.',
   h1: 'Springing power of attorney: a power that waits for incapacity',
-  intro: `A <strong>springing power of attorney</strong> takes effect only when the principal becomes incapacitated, usually certified by a doctor. It must still be durable, which ${n(N.durable())} of the ${n(N_STATES)} jurisdictions presume.`,
+  intro: `A <strong>springing power of attorney</strong> takes effect only when the principal becomes incapacitated, usually certified by a doctor. It must still be durable, which ${n(N.durable())} of the 50 states and DC presume.`,
   resume: `The springing power of attorney appeals to people who want to keep full control while healthy: the agent has nothing in hand until a defined event happens, usually a written finding by one or two physicians that the principal can no longer manage their affairs. The price of that comfort is paid at the worst moment. On the day the family needs the agent to act, the bank asks for proof that the trigger happened, the doctor hesitates to put incapacity in writing, privacy rules slow the release of records and bills go unpaid. For these reasons many estate lawyers prefer a power that is effective at once and kept in a drawer, and Florida no longer allows new springing financial powers. Where it is allowed, the document should name who certifies, how, and authorize release of medical information for that purpose.`,
   tool: 'valid',
   body: (h) => `

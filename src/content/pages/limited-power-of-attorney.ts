@@ -7,7 +7,7 @@ export default definePage({
   title: 'Limited Power of Attorney 2026: One Task, One Date, by State',
   description: 'Limited power of attorney in 2026: how to restrict it to one task or one date, the signing rule of your state, and when a bank or title office asks more.',
   h1: 'Limited power of attorney: authority for one task only',
-  intro: `A <strong>limited power of attorney</strong> gives an agent authority for named transactions only, such as one house closing. It is signed like any power of attorney: a notary is required in ${n(N.poaNotary())} of the ${n(N_STATES)} jurisdictions.`,
+  intro: `A <strong>limited power of attorney</strong> gives an agent authority for named transactions only, such as one house closing. It is signed like any power of attorney: a notary is required in ${n(N.poaNotary())} of the 50 states and DC.`,
   resume: `A limited, or special, power of attorney is the narrowest kind. Instead of handing over every financial matter, it names the job: sign the closing documents for 12 Oak Street, sell a car, deal with one bank account while the principal is overseas, or handle a single tax matter. It ends when the job is done, on the date written in the document, or on the usual events: death, revocation or, unless it is durable, incapacity. Because the authority is narrow, a third party asked to rely on it reads it closely, and any act outside the description will be refused. The cure is precise drafting: describe the property, the account or the transaction, the price range if relevant, and an end date.`,
   tool: 'sign',
   body: (h) => `
