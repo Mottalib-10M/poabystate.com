@@ -35,14 +35,14 @@ export const HOME = {
 <h2>Five mistakes that make banks refuse a power of attorney</h2>
 <ol>
 <li>Signed without the witnesses or notary your state requires, or with a witness the statute excludes.</li>
-<li>No durability wording in a state where silence means the power ends on incapacity.</li>
-<li>Big powers, such as gifts, trust changes or beneficiary changes, granted only by a general clause.</li>
-<li>No agent’s acknowledgment or certification where the state asks for one.</li>
+<li>The paper does not say it keeps working if the signer gets worse, in a state where it must.</li>
+<li>Big powers (gifts, changing who inherits) not initialed one by one.</li>
+<li>The agent did not sign the short page some states ask the agent to sign.</li>
 <li>An old copy: banks often want the original or a certified copy, and some want it recent.</li>
 </ol>
 <p>The Uniform Act protects a bank that accepts a valid document in good faith and lets the agent go to court if a refusal is unreasonable. Several states now set a deadline for the answer.</p>
 <h2>Doing it yourself, or with a lawyer</h2>
-<p>Most states print a statutory form that anyone can fill in for free: ${n(N.statForm())} states have a financial form in their law, and nearly all have a health care form. The ${h.a('how-to-get-power-of-attorney', 'how to get power of attorney')} guide and the ${h.a('general-power-of-attorney-form', 'general power of attorney form')} page explain each step and estimate the cost of signing. A lawyer is worth it for large estates, blended families, business interests or when capacity may be challenged.</p>
+<p>Most states print a free fill-in form in their law (a statutory form): ${n(N.statForm())} states have a financial form in their law, and nearly all have a health care form. The ${h.a('how-to-get-power-of-attorney', 'how to get power of attorney')} guide and the ${h.a('general-power-of-attorney-form', 'general power of attorney form')} page explain each step and estimate the cost of signing. A lawyer is worth it for large estates, blended families, business interests or when capacity may be challenged.</p>
 <h2>How to revoke or change it</h2>
 <p>A principal who still has capacity can revoke at any time, in writing, and should tell the agent and every bank that holds a copy. Where the power was recorded for real estate, record the revocation too. The ${h.a('power-of-attorney-revocation-form', 'revocation form')} page gives the steps and a checker of whether an old document still works.</p>`,
   faqs: [

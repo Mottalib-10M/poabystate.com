@@ -23,7 +23,7 @@ const sources = x.sources.map(([name, url]) => ({ name, url }));
 const jsonLd = [websiteSchema(lang), organizationSchema(lang), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), faqSchema(x.faqs, lang)];
 const routes = [
   { t: 'Your parent, spouse or you can still sign', d: 'Name someone you trust now: the steps, the form and who must be there.', id: 'how-to-get-power-of-attorney' },
-  { t: 'Memory is fading', d: 'Good and bad days: check capacity first, then sign.', id: 'power-of-attorney-with-dementia' },
+  { t: 'Memory or health is getting worse', d: 'Dementia, Parkinson’s, after a stroke: check capacity first, then sign.', id: 'power-of-attorney-with-dementia' },
   { t: 'They can no longer sign', d: 'Only a court can name someone: compare the two routes.', id: 'guardianship-vs-power-of-attorney' },
 ];
 const statePages = PAGES.filter((p) => p.group === 'states');
