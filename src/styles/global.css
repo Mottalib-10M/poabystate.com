@@ -105,7 +105,8 @@ h1 { font-weight: 700; } h2 { font-weight: 650; } h3 { font-weight: 600; }
 @layer components {
   .clamp { position: relative; }
   .clamp-rest { display: none; }
-  .clamp-toggle { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  /* 0 × 0 (still focusable): check-premier-ecran took a visible 1 px checkbox for a calculator on pages without one. */
+  .clamp-toggle { position: absolute; width: 0; height: 0; margin: 0; opacity: 0; appearance: none; }
   .clamp-toggle:checked ~ p .clamp-rest { display: inline; }
   .clamp-toggle:checked ~ .clamp-more { display: none; }
   .clamp-more { display: inline-block; cursor: pointer; margin-top: .25rem; font-size: .875rem; font-weight: 600; color: var(--color-accent-700); text-decoration: underline; text-underline-offset: 3px; }
