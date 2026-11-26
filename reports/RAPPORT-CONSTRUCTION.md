@@ -1,6 +1,47 @@
-# Rapport de construction : poabystate.com (2026-11-25)
+# Rapport de construction : poabystate.com
 
-Site n° 6 de SYNTHESE-IDEES.md : procuration, directives anticipées, tutelle et curatelle par État, USA, en anglais seul (§3). Couverture : US seulement. Aucun lien vers le portefeuille ni vers probatepoa.com, aucun texte commun (check-portefeuille : 0 copié, 0 lié, 59 sites comparés). Pas de doublon avec us-estate-tax ni us-family-law.
+## État au 2026-11-26 (portage de la factory du 25/11 et du 26/11)
+
+**Portage** (commit 22d16e1) : fusion trois voies `git merge-file` avec pour base le gabarit au commit c30e997 (celui
+d'où le site est né) et pour cible le gabarit HEAD (d706803). Copiés : scripts (check-trame, check-simulateurs,
+check-layout, check-cookies, check-contraste, check-regles, check-seo, gen-flag-icon, generate-og-images), Clamp, Fond,
+GuideLayout, LegalIdentity, Sources, MiniSimAutonome, kit, NumberField, Toggle, clamp.ts, format.ts, libelles-trame,
+mini-etat, mini-types, tests 11-25, 11-26, testeurs-naifs, 11-14. Fusionnés à la main : MentionExemple (prop `aide`
+retirée), MiniSim (mémoire maison de l'État remplacée par `remember`, `lk` gardé par une enveloppe, spec mémorisée,
+valeurs lues dans l'adresse), BaseLayout (`data-nav-liens text-white`), PageLayout (sans conflit), params-2026.json
+(`exemple`).
+- Menu par situation : « Sign one now », « Medical wishes », « Parent can’t decide », « Other cases » + « Your state ».
+- État vide, mémorisé (`poabystate-st`), 6 boutons rapides ; réponses décisives en boutons (`choisir`) : ce que dit le
+  papier, ce qui s'est passé, capacité, papiers signés, décisions, document.
+- Citations de loi sorties des lignes du résultat → « Sources » repliées ; texte de fond replié (`slot="fond"`).
+- check-simulateurs (doublons) : outil principal fixé par la page quand elle a sa valeur (living will : santé ;
+  notaire : financier ; révocation : « cancelled » ; médical, démence, conservatorship : décisions) ; sinon un lien
+  `data-lien-outil` vers l'outil avec la valeur dans l'adresse (13 pages) ; minis du corps non fixés → liens.
+- package.json : `check:statique` / `check:navigateur`, preview `--host 127.0.0.1`.
+
+## Testeurs naïfs (protocole du 26/11)
+
+| Tour | Commit | T1 | T2 | T3 | Moyennes C / F / U |
+|---|---|---|---|---|---|
+| 6 (avant portage, ancien protocole) | 37fe988 | 6/5/6 | 7/6/7 | 6/6/7 | 6,3 / 5,7 / 6,7 |
+| 07 | bfc5ee2 | 7/6/7 | 8/7/8 | 6/6/6 | 7,0 / 6,3 / 7,0 |
+| 08 | 92dc52a | en cours | | | |
+
+`check-puis-captures.sh` tour 07 : rc 0 au 3e passage (1er : premier-écran sur les pages à lien — case à cocher 1 px
+du Clamp prise pour un simulateur ; 2e : contraste du bouton de lien, couleur `.hero-card a`). Tours 08 : statique
+lancé à la main hors check-sources (sources inchangées), navigateur + captures sous le verrou.
+
+## Défauts de la factory rencontrés (aucune modification de `_trame`)
+1. `check-seo.py` l. ~321 : une page dont l'outil est remplacé par un lien `data-lien-outil` (recommandé par
+   check-simulateurs) devient un « guide » à 1 200 mots ; contourné en posant `data-outil` sur la carte du lien.
+2. `check-premier-ecran.mjs` l. 82 : la case à cocher 1 px du Clamp (`.clamp-toggle`) est prise pour un simulateur sur
+   une page sans outil ; contourné en CSS (0 × 0).
+3. `check-simulateurs.py` : la signature d'un outil ignore les valeurs par défaut de la page ; un site à 9 outils
+   pour 42 pages doit remplacer 13 outils principaux par des liens.
+4. MiniSim de la trame : `getSpec()` rend un objet neuf à chaque rendu, et `useMiniEtat` relit la mémoire dans un
+   `useEffect([spec])` : rendus en boucle possibles ; contourné par `useMemo` dans MiniSim.
+5. `captures.mjs` : après des gestes `cliquer`, la capture « -1 » part de la position défilée (sous le résultat) : le
+   testeur ne voit pas son résultat sur « -1 » (il est en « -suite1 »).
 
 ## Domaines (reports/DOMAINES.md)
 - **Préféré : poabystate.com**
