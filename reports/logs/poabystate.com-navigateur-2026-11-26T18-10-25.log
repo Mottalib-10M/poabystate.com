@@ -1,0 +1,38 @@
+
+> poabystate.com@0.1.0 check:navigateur
+> $HOME/Documents/GitHub/_trame/avec-verrou-playwright.sh sh -c 'node scripts/check-layout.mjs . && node scripts/check-url-propre.mjs . && node scripts/check-premier-ecran.mjs . && node scripts/check-nombres.mjs . && node scripts/check-contraste.mjs . && node scripts/check-saisie.mjs .'
+
+check-layout: 44 pages × 4 largeurs, 0 défaut(s)
+check-url-propre: 44 page(s) du sitemap, 0 défaut(s)
+✗ /en/advance-directive-form/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/financial-power-of-attorney/
+   - ordinateur : premier champ à 499 px (limite 461)
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/five-wishes-documents/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/general-power-of-attorney-form/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/guardianship-and-conservatorship/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/guardianship-forms/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/health-care-proxy/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/healthcare-directive/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/limited-power-of-attorney/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/living-will-template/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/medical-power-of-attorney/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/psychiatric-advance-directive/
+   - ordinateur : premier champ à 499 px (limite 461)
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/springing-power-of-attorney/
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+✗ /en/vehicle-power-of-attorney/
+   - ordinateur : premier champ à 529 px (limite 461)
+   - résultat introuvable : marquer le bloc du résultat avec data-resultat
+check-premier-ecran : 14 page(s) fautive(s) sur 42 page(s) à simulateur (44 pages lues)

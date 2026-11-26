@@ -1,0 +1,213 @@
+
+> poabystate.com@0.1.0 check:statique
+> python3 scripts/check-code.py . && npm run build && npx vitest run && node scripts/typo-nbsp.mjs dist --check && node scripts/check-legal.mjs && python3 scripts/check-seo.py . && python3 scripts/check-unique.py . && python3 scripts/check-trame.py . && python3 scripts/check-liens.py . && node scripts/check-sources.mjs . && python3 scripts/check-simulateurs.py . && python3 scripts/check-hreflang.py . && python3 scripts/check-anglais.py . && python3 scripts/check-portefeuille.py . && python3 scripts/check-cookies.py . && node scripts/check-droits.mjs . && node scripts/check-copie.mjs . && python3 scripts/check-regles.py . && python3 scripts/check-motcle.py .
+
+check-code : 0 défaut (barre en bas, formateurs, tests sur dist/)
+
+> poabystate.com@0.1.0 build
+> astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
+
+17:06:52 [types] Generated 24ms
+17:06:52 [build] output: "static"
+17:06:52 [build] mode: "static"
+17:06:52 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com/dist/
+17:06:52 [build] Collecting build info...
+17:06:52 [build] ✓ Completed in 43ms.
+17:06:52 [build] Building static entrypoints...
+17:06:54 [vite] ✓ built in 1.18s
+17:06:54 [vite] ✓ built in 597ms
+17:06:54 [build] Rearranging server assets...
+
+ generating static routes 
+17:06:54   ├─ /404.html (+11ms) 
+17:06:54   ├─ /embed/poa-signing-checker/index.html (+15ms) 
+17:06:54   ├─ /en/about/index.html (+7ms) 
+17:06:54   ├─ /en/contact/index.html (+5ms) 
+17:06:54   ├─ /en/cookies/index.html (+4ms) 
+17:06:54   ├─ /en/editorial-policy/index.html (+4ms) 
+17:06:54   ├─ /en/legal-notice/index.html (+4ms) 
+17:06:54   ├─ /en/method/index.html (+5ms) 
+17:06:54   ├─ /en/privacy/index.html (+6ms) 
+17:06:54   ├─ /en/widget/index.html (+3ms) 
+17:06:54   ├─ /en/index.html (+11ms) 
+17:06:54   ├─ /en/durable-power-of-attorney/index.html (+9ms) 
+17:06:54   ├─ /en/how-to-get-power-of-attorney/index.html (+5ms) 
+17:06:54   ├─ /en/does-power-of-attorney-need-to-be-notarized/index.html (+6ms) 
+17:06:54   ├─ /en/medical-power-of-attorney/index.html (+3ms) 
+17:06:54   ├─ /en/financial-power-of-attorney/index.html (+3ms) 
+17:06:54   ├─ /en/limited-power-of-attorney/index.html (+3ms) 
+17:06:54   ├─ /en/general-power-of-attorney-form/index.html (+4ms) 
+17:06:54   ├─ /en/springing-power-of-attorney/index.html (+2ms) 
+17:06:54   ├─ /en/power-of-attorney-revocation-form/index.html (+4ms) 
+17:06:54   ├─ /en/power-of-attorney-for-minor/index.html (+5ms) 
+17:06:54   ├─ /en/vehicle-power-of-attorney/index.html (+3ms) 
+17:06:54   ├─ /en/power-of-attorney-with-dementia/index.html (+3ms) 
+17:06:54   ├─ /en/irs-2848/index.html (+4ms) 
+17:06:54   ├─ /en/advance-directive-form/index.html (+4ms) 
+17:06:54   ├─ /en/healthcare-directive/index.html (+2ms) 
+17:06:54   ├─ /en/living-will/index.html (+3ms) 
+17:06:54   ├─ /en/health-care-proxy/index.html (+2ms) 
+17:06:54   ├─ /en/psychiatric-advance-directive/index.html (+2ms) 
+17:06:54   ├─ /en/five-wishes-documents/index.html (+2ms) 
+17:06:54   ├─ /en/living-will-template/index.html (+2ms) 
+17:06:54   ├─ /en/guardianship/index.html (+5ms) 
+17:06:54   ├─ /en/conservatorship/index.html (+3ms) 
+17:06:54   ├─ /en/temporary-guardianship/index.html (+3ms) 
+17:06:54   ├─ /en/guardianship-and-conservatorship/index.html (+2ms) 
+17:06:54   ├─ /en/lps-conservatorship/index.html (+4ms) 
+17:06:54   ├─ /en/guardianship-forms/index.html (+3ms) 
+17:06:54   ├─ /en/guardianship-vs-power-of-attorney/index.html (+3ms) 
+17:06:54   ├─ /en/guardianship-medical/index.html (+3ms) 
+17:06:54   ├─ /en/power-of-attorney-florida/index.html (+4ms) 
+17:06:54   ├─ /en/power-of-attorney-california/index.html (+3ms) 
+17:06:54   ├─ /en/power-of-attorney-new-york/index.html (+4ms) 
+17:06:54   ├─ /en/power-of-attorney-north-carolina/index.html (+5ms) 
+17:06:54   ├─ /en/power-of-attorney-ohio/index.html (+4ms) 
+17:06:54   ├─ /en/power-of-attorney-pennsylvania/index.html (+4ms) 
+17:06:54   ├─ /en/power-of-attorney-texas/index.html (+4ms) 
+17:06:54   ├─ /en/power-of-attorney-virginia/index.html (+6ms) 
+17:06:54   ├─ /en/power-of-attorney-washington-state/index.html (+7ms) 
+17:06:54   ├─ /en/power-of-attorney-illinois/index.html (+6ms) 
+17:06:54   ├─ /en/power-of-attorney-michigan/index.html (+5ms) 
+17:06:54   ├─ /en/power-of-attorney-arizona/index.html (+4ms) 
+17:06:54   ├─ /en/power-of-attorney-georgia/index.html (+6ms) 
+17:06:54   ├─ /llms.txt (+3ms) 
+17:06:54   ├─ /index.html (+6ms) 
+17:06:54 ✓ Completed in 295ms.
+
+17:06:55 [build] ✓ Completed in 2.12s.
+17:06:55 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+17:06:55 [build] 53 page(s) built in 2.20s
+17:06:55 [build] Complete!
+typo-nbsp: 0 espace(s) rendue(s) insécable(s) dans 0 page(s)
+check-snippets : 44 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes
+
+ RUN  v4.1.12 /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com
+
+
+ Test Files  5 passed (5)
+      Tests  107 passed (107)
+   Start at  17:06:56
+   Duration  680ms (transform 1.12s, setup 0ms, import 1.50s, tests 410ms, environment 0ms)
+
+typo-nbsp: 0 espace(s) à corriger dans 0 page(s)
+typo-nbsp: 0 décimale(s) avec un point dans une langue à virgule
+typo-nbsp: 0 pourcentage(s) écrit(s) mal placé(s) : « 20 % » là où la langue écrit « 20% », ou après le nombre en turc, qui écrit « %20 » (souvent dans un composant React : corriger la source)
+typo-nbsp: 0 mot(s) français sans accent ou avec un accent faux
+Identité légale complète, aucune mention provisoire.
+. : 44 pages indexables, 0 à corriger
+
+. : 44 pages comparées, 0 paire(s) trop proches, 0 question(s) recyclée(s)
+
+. : 52 pages, 0 à corriger, 0 question(s) de FAQ recyclée(s)
+. : 56 pages, 0 cible(s) morte(s), 0 lien(s) a corriger, 0 route(s) vide(s)
+check-sources: 178 source(s), 0 morte(s), 30 injoignable(s), 41 bloquée(s) aux robots
+  ~ connexion https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-556-205  (serveur en panne ? à revérifier)
+  ~ connexion https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-5506  (serveur en panne ? à revérifier)
+  ~ connexion https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-5312  (serveur en panne ? à revérifier)
+  ~ connexion https://gc.nh.gov/rsa/html/X/137-J/137-J-14.htm  (serveur en panne ? à revérifier)
+  ~ connexion https://gc.nh.gov/rsa/html/XLIV/464-A/464-A-12.htm  (serveur en panne ? à revérifier)
+  ~ connexion https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2113&ChapterID=60  (serveur en panne ? à revérifier)
+  ~ connexion https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH12/SECT15-12-105/  (serveur en panne ? à revérifier)
+  ~ connexion https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/ArticleV/Section5-501  (serveur en panne ? à revérifier)
+  ~ connexion https://nebraskalegislature.gov/laws/statutes.php?statute=30-4005  (serveur en panne ? à revérifier)
+  ~ connexion https://codes.ohio.gov/ohio-revised-code/section-1337.25  (serveur en panne ? à revérifier)
+  ~ connexion https://www.oregonlegislature.gov/bills_laws/ors/ors127.html  (serveur en panne ? à revérifier)
+  ~ connexion https://www.ilga.gov/legislation/ilcs/ilcs4.asp?ActID=2104&ChapterID=60&SeqStart=8600000&SeqEnd=11500000  (serveur en panne ? à revérifier)
+  ~ connexion https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH45/SECT39-4510/  (serveur en panne ? à revérifier)
+  ~ connexion https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter201D/Section2  (serveur en panne ? à revérifier)
+  ~ connexion https://nebraskalegislature.gov/laws/statutes.php?statute=30-3404  (serveur en panne ? à revérifier)
+  ~ connexion https://codes.ohio.gov/ohio-revised-code/section-1337.12  (serveur en panne ? à revérifier)
+  ~ connexion https://www.oregonlegislature.gov/bills_laws/ors/ors125.html  (serveur en panne ? à revérifier)
+  ~ connexion https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH5/SECT15-5-310/  (serveur en panne ? à revérifier)
+  ~ connexion https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/ArticleV/Section5-308  (serveur en panne ? à revérifier)
+  ~ connexion https://webserver.rilegislature.gov/Statutes/TITLE18/18-16/18-16-2.htm  (serveur en panne ? à revérifier)
+  ~ connexion https://nebraskalegislature.gov/laws/statutes.php?statute=30-2626  (serveur en panne ? à revérifier)
+  ~ connexion https://codes.ohio.gov/ohio-revised-code/section-2111.02  (serveur en panne ? à revérifier)
+  ~ connexion https://code.wvlegislature.gov/39B-1-105/  (serveur en panne ? à revérifier)
+  ~ connexion https://docs.legis.wisconsin.gov/statutes/statutes/244/I/05  (serveur en panne ? à revérifier)
+  ~ connexion https://webserver.rilegislature.gov/Statutes/TITLE23/23-4.10/23-4.10-2.htm  (serveur en panne ? à revérifier)
+  ~ connexion https://code.wvlegislature.gov/16-30-4/  (serveur en panne ? à revérifier)
+  ~ connexion https://docs.legis.wisconsin.gov/statutes/statutes/155/10  (serveur en panne ? à revérifier)
+  ~ connexion https://webserver.rilegislature.gov/Statutes/TITLE33/33-15/INDEX.htm  (serveur en panne ? à revérifier)
+  ~ connexion https://code.wvlegislature.gov/44A-2-14/  (serveur en panne ? à revérifier)
+  ~ connexion https://docs.legis.wisconsin.gov/statutes/statutes/54  (serveur en panne ? à revérifier)
+  ? 403 https://law.justia.com/codes/arkansas/title-28/subtitle-5/chapter-68/subchapter-1/section-28-68-105/  (à vérifier à la main)
+  ? 403 https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=4121  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/arkansas/title-20/subtitle-2/chapter-6/  (à vérifier à la main)
+  ? 403 https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=4673  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/arkansas/title-28/subtitle-5/chapter-65/  (à vérifier à la main)
+  ? 403 https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=2257  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/georgia/title-10/chapter-6b/  (à vérifier à la main)
+  ? 403 https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=WIC&division=5.&title=&part=1.&chapter=&article=  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/georgia/title-31/chapter-32/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/georgia/title-29/chapter-4/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/mississippi/title-87/chapter-3/section-87-3-105/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/mississippi/title-41/chapter-41/section-41-41-205/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/mississippi/title-93/chapter-20/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-jersey/title-46/section-46-2b-8-9/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-jersey/title-26/section-26-2h-56/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-jersey/title-3b/section-3b-12-24-1/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-mexico/chapter-45/article-5b/part-1/section-45-5b-105/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-mexico/chapter-24/article-7a/section-24-7a-2/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/new-mexico/chapter-45/article-5/part-3/section-45-5-310/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/tennessee/title-34/chapter-6/part-1/section-34-6-102/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/tennessee/title-68/health/chapter-11/part-18/section-68-11-1803/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/tennessee/title-34/chapter-1/section-34-1-132/  (à vérifier à la main)
+  ? 403 https://law.justia.com/codes/  (à vérifier à la main)
+  ? 403 https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0551E/HRS_0551E-0003.htm  (à vérifier à la main)
+  ? 403 https://www.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0327E/HRS_0327E-0003.htm  (à vérifier à la main)
+  ? 403 https://www.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0005-0312.htm  (à vérifier à la main)
+  ? 403 https://www.marylandattorneygeneral.gov/Health%20Policy%20Documents/adirective.pdf  (à vérifier à la main)
+  ? 403 https://www.leg.state.nv.us/NRS/NRS-162A.html  (à vérifier à la main)
+  ? 403 https://www.leg.state.nv.us/NRS/NRS-159.html  (à vérifier à la main)
+  ? 403 https://gc.nh.gov/rsa/html/LVI/564-E/564-E-105.htm  (à vérifier à la main)
+  ? 403 https://www.nysenate.gov/legislation/laws/GOB/5-1501B  (à vérifier à la main)
+  ? 403 https://www.nysenate.gov/legislation/laws/PBH/2981  (à vérifier à la main)
+  ? 403 https://www.nysenate.gov/legislation/laws/MHY/81.23  (à vérifier à la main)
+  ? 403 https://www.health.ny.gov/publications/1430.pdf  (à vérifier à la main)
+  ? 403 https://www.health.ny.gov/professionals/patients/health_care_proxy/  (à vérifier à la main)
+  ? 403 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_32C/GS_32C-1-105.html  (à vérifier à la main)
+  ? 403 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_32A/GS_32A-16.html  (à vérifier à la main)
+  ? 403 https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_35A.html  (à vérifier à la main)
+  ? 405 https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care  (à vérifier à la main)
+  ? 405 https://www.nia.nih.gov/health/legal-and-financial-planning/legal-and-financial-planning-people-dementia  (à vérifier à la main)
+  ? 403 https://www.samhsa.gov/resource/dbhis/practical-guide-psychiatric-advance-directives  (à vérifier à la main)
+   (avertissement) /en/ : liste courte réglée d'avance (home-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/irs-2848/ : liste courte réglée d'avance (calc-irs-recv) dans « irs » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/lps-conservatorship/ : liste courte réglée d'avance (calc-lps-y) dans « lps » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-arizona/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-california/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-florida/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-for-minor/ : liste courte réglée d'avance (calc-minor-y) dans « minor » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-georgia/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-illinois/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-michigan/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-new-york/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-north-carolina/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-ohio/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-pennsylvania/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-texas/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-virginia/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/power-of-attorney-washington-state/ : liste courte réglée d'avance (calc-sign-doc) dans « sign » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/temporary-guardianship/ : liste courte réglée d'avance (calc-emerg-y) dans « emerg » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+. : 42 page(s) de contenu, 0 sans simulateur, 0 défaut(s) d'outil (doublon, citation)
+. : 44 pages, 0 avec hreflang, 0 à corriger
+. : site anglophone, contrôle sans objet.
+check-portefeuille : 0 paragraphe(s) copiés, 0 site(s) du portefeuille liés, 59 sites comparés.
+check-cookies : 0 défaut (54 pages, Clarity sur 0, GA4 sur 0, langues en)
+check-droits : 52 page(s) lues dans dist ; licences citées : aucune ; workflow planifié : non
+  (a) liens soumis à autorisation (citer l’organisme sans lien : titre, adresse en texte, date) : 0
+  (b) relais juridique présenté comme officiel (lien vers le texte officiel, ou « relais non officiel ») : 0
+  (c) copie web.archive.org présentée comme officielle (écrire « copie archivée du JJ/MM/AAAA ») : 0
+  (d) attribution de licence absente du pied de page : 0
+  (e) promesse de mise à jour sans workflow planifié (écrire « lu le JJ/MM/AAAA, mise à jour manuelle ») : 0
+check-droits : 0 défaut
+check-copie : sans objet (pas de data/textes-sources/*.txt)
+  trame        ok         site le plus proche : probatepoa.com (build local) (38 % de blocs en commun)
+  chiffres     ok         date de mise à jour visible · 49 source(s) officielle(s) liée(s)
+  credibilite  ok         À propos lié · méthode liée
+  reseau       ok         liens vers : aucun site du portefeuille
+  publicite    ok         0 emplacement(s) publicitaire(s) sur l’accueil
+check-regles : 314 accueils comparés, 0 règle(s) KO ou à revoir
+check-motcle : 0/42 page(s) où le terme-clé du titre manque {}

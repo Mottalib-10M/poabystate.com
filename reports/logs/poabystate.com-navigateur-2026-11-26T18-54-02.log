@@ -1,0 +1,23 @@
+
+> poabystate.com@0.1.0 check:navigateur
+> $HOME/Documents/GitHub/_trame/avec-verrou-playwright.sh sh -c 'node scripts/check-layout.mjs . && node scripts/check-url-propre.mjs . && node scripts/check-premier-ecran.mjs . && node scripts/check-nombres.mjs . && node scripts/check-contraste.mjs . && node scripts/check-saisie.mjs .'
+
+check-layout: 44 pages × 4 largeurs, 0 défaut(s)
+check-url-propre: 44 page(s) du sitemap, 0 défaut(s)
+check-premier-ecran : 0 page(s) fautive(s) sur 28 page(s) à simulateur (44 pages lues)
+  40 page(s), 0 champ(s) mal formaté(s)
+check-contraste: 44 page(s), 14 texte(s) sous le seuil
+  /en/advance-directive-form/ — a « Check how a directive is signed in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/financial-power-of-attorney/ — a « Check who must be there when you sign in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/five-wishes-documents/ — a « Check how your directive must be signed in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/general-power-of-attorney-form/ — a « Work out what signing your form will cost → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/guardianship-and-conservatorship/ — a « Check whether a power of attorney or a court fits your famil » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/guardianship-forms/ — a « Work out what a guardianship costs if you file yourself → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/health-care-proxy/ — a « Check how a health care proxy is signed in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/healthcare-directive/ — a « Check how the healthcare directive is signed in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/limited-power-of-attorney/ — a « Check who must be there when you sign in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/living-will-template/ — a « Check the witness rule for your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/medical-power-of-attorney/ — a « Check how a medical power of attorney is signed in your stat » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/psychiatric-advance-directive/ — a « Check how a health care directive is signed in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/springing-power-of-attorney/ — a « Check whether a signed power of attorney still works → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
+  /en/vehicle-power-of-attorney/ — a « Check who must be there when you sign in your state → » : 1.11:1 < 4.5 (rgb(10, 49, 97) sur rgb(8, 42, 82), 17 px) [inline-block rounded-lg bg-accent-600 px-4 py-3 text-base fo]
