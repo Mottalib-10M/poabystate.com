@@ -9,7 +9,7 @@ export default definePage({
   h1: 'Medical guardianship: consent to treatment through the court',
   intro: `<strong>Guardianship for medical decisions</strong> is needed when a patient cannot consent, named no health care agent, and no relative can act under the state’s surrogate law. Signing a health care directive, which ${n(N.hcTwoW())} of the 50 states and DC witness with two people, avoids it.`,
   resume: `Hospitals face this every day: an unconscious or confused patient needs a procedure, a discharge to a nursing home, or a decision about life support, and no one has authority. Most states first turn to their default surrogate statute, which ranks relatives who can decide without a court: typically spouse, adult children, parents, siblings, sometimes a close friend. A guardianship of the person, or a narrow medical guardianship limited to health decisions, becomes necessary when there is no one in that list, when relatives of equal rank disagree, when the decision is one the statute reserves to a court, or when a long-term placement requires ongoing authority. In an emergency, treatment can usually proceed under implied consent, and courts can appoint a temporary guardian within days.`,
-  tool: 'route', toolDefaults: { need: 2 },
+  tool: 'route', toolDefaults: { need: 2 }, toolLocked: ['need'],
   body: (h) => `
 <h2>When a medical guardianship is needed</h2>
 <ul><li>No health care agent and no relative available under the surrogate statute.</li><li>Relatives disagree and the hospital ethics process fails.</li><li>A long-term nursing home placement against the person’s objection.</li><li>Treatments that state law reserves to court approval, such as some psychiatric treatments or sterilization.</li></ul>

@@ -9,7 +9,7 @@ export default definePage({
   h1: 'Advance directive form: the official form of your state',
   intro: `An <strong>advance directive form</strong> records your treatment wishes and names a health care agent. ${n(STATES.filter((s) => s.hc.form).length)} of the 50 states and DC have an official form linked here, free and without registration.`,
   resume: `“Advance directive” is the umbrella term for the documents that speak for you when you cannot: a living will with instructions about life-sustaining treatment, a health care power of attorney or proxy naming an agent, and in some states a combined form that does both. The federal Patient Self-Determination Act requires hospitals, nursing homes and home health agencies that take Medicare or Medicaid to ask adult patients whether they have one and to give information about the state’s law, which is why many people first meet the form at admission. The best form to use is the one your state prints in its statute or publishes through its health department, attorney general or bar association: it matches the state’s wording, and doctors there recognize it. Out-of-state forms are often honored but can raise questions.`,
-  tool: 'sign', toolDefaults: { doc: 2 },
+  tool: 'sign', toolLink: ['Check how a directive is signed in your state', '/en/living-will/?doc=2'],
   body: (h) => `
 <h2>Official advance directive forms by state</h2>
 ${h.table(['State', 'Name of the document', 'Sign before', 'Official form'], STATES.map((s) => [PAGE_OF[s.code] ? h.a(PAGE_OF[s.code], s.name) : s.name, cap(s.hc.doc), cap(signLabel(s.hc.sign)), s.hc.form ? h.ext(s.hc.form, 'Open the form') : 'In the statute']), 'Advance directive: official forms and signing rules')}

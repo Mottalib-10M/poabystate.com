@@ -2,11 +2,17 @@
 /** The HTML body of a content file, with its mini-simulators rendered as islands (data-simulateur-secondaire). */
 import MiniSim from './calc/MiniSim';
 import { miniHref } from '../lib/mini-targets';
+import { getSpec } from '../lib/mini-specs';
 interface Props { html: string; path: string; prefix?: string }
 const { html, path, prefix = 'b' } = Astro.props;
 const parts = html.split(/<!--mini:([A-Za-z0-9_]+)(?:\|([A-Za-z0-9+/=]+))?-->/);
 const opts = (b?: string) => (b ? JSON.parse(Buffer.from(b, 'base64').toString('utf8')) : {});
+// 2026-11-26 (check-simulateurs, §9.3): a mini the page does not fix repeats the calculator of another page: a link
+// to that calculator, the mini's values in the address (MiniSim reads them).
+const lien = (kind: string, o: { defaults?: Record<string, number> }) => { const h = miniHref(kind, path); const q = new URLSearchParams(Object.entries(o.defaults ?? {}).map(([k, x]) => [k, String(x)])).toString(); return h === '#calculator' ? h : `${h}${q ? `?${q}` : ''}${h.includes('#') ? '' : '#calculator'}`; };
 ---
 <div class="prose prose-slate max-w-none prose-headings:font-serif">
-  {parts.map((p, i) => i % 3 === 0 ? <Fragment set:html={p ?? ''} /> : i % 3 === 1 ? <div data-chrome data-simulateur-secondaire class="not-prose"><MiniSim client:load kind={p} href={miniHref(p, path)} idPrefix={`${prefix}${i}`} {...opts(parts[i + 1])} /></div> : null)}
+  {parts.map((p, i) => i % 3 === 0 ? <Fragment set:html={p ?? ''} /> : i % 3 === 1 ? (opts(parts[i + 1]).locked
+    ? <div data-chrome data-simulateur-secondaire class="not-prose"><MiniSim client:load kind={p} href={miniHref(p, path)} idPrefix={`${prefix}${i}`} {...opts(parts[i + 1])} /></div>
+    : <p class="not-prose"><a data-lien-outil href={lien(p, opts(parts[i + 1]))} class="font-semibold text-accent-700 underline">{opts(parts[i + 1]).title ?? getSpec(p, 'en').title} →</a></p>) : null)}
 </div>

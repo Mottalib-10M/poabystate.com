@@ -25,6 +25,8 @@ export interface PageDef {
   resume: string;
   /** Calculator at the top. */
   tool: string; toolTitle?: string; toolDefaults?: Record<string, number>; toolLocked?: string[];
+  /** Same question as another page's calculator (check-simulateurs, 2026-11-26): a link to it, the page's value in the address. */
+  toolLink?: [string, string];
   body: (h: Helpers) => string;
   faqs: FAQ[];
   related: string[];

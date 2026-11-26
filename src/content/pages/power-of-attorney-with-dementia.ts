@@ -9,7 +9,7 @@ export default definePage({
   h1: 'Power of attorney with dementia: is it too late?',
   intro: `A <strong>power of attorney with dementia</strong> is valid if the person understood it when signing. A diagnosis alone does not remove capacity, and in ${n(N.durable())} of the 50 states and DC the power stays in force as the illness progresses.`,
   resume: `Families often realize the need for a power of attorney right after a diagnosis of Alzheimer’s disease or another dementia, and wonder whether it is already too late. The law asks a narrow question: at the moment of signing, did the person understand the nature of the document, what powers it gives, who the agent is and, broadly, what property is involved? People in the early and middle stages of dementia often can, especially on good days and with time to explain. A diagnosis is not a finding of incapacity. What matters is to sign as early as possible, to have the person’s capacity assessed and noted, ideally by the treating physician near the signing date, and to make sure the document is durable so that it keeps working as the illness advances.`,
-  tool: 'route',
+  tool: 'route', toolDefaults: { need: 3 }, toolLocked: ['need'],
   body: (h) => `
 <h2>Signing a power of attorney with dementia: capacity on the day</h2>
 <p>Capacity for a power of attorney is usually judged like capacity for a contract, a higher bar than for a will in many states. Choose a morning or a time of day when the person is at their best, explain the document in plain words, let them say who they want as agent, and avoid having the future agent lead the conversation. A lawyer or notary who meets the person alone for a few minutes adds weight.</p>

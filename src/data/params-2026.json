@@ -23,5 +23,24 @@
     "en": "Social Security Administration: Representative payee program"
    }
   }
+ },
+ "exemple": {
+  "_regle": "Un seul personnage d'exemple pour tout le site (2026-11-26, MASTERFACTORY §9.3) : chaque mini-simulateur part de ces valeurs (src/lib/mini-specs.ts, const E). L'État et les réponses décisives (ce que dit le papier, capacité, papiers déjà signés) partent vides : le lecteur les choisit.",
+  "description": {
+   "en": "Example for a financial power of attorney: 2 documents at a $10 notary fee each, starting December 1, 2026"
+  },
+  "valeurs": {
+   "doc": 1,
+   "m": 12,
+   "d": 1,
+   "y": 2026,
+   "docs": 2,
+   "fee": 10,
+   "recv": 2026,
+   "from": 2022,
+   "filing": 300,
+   "hours": 10,
+   "rate": 300
+  }
  }
 }

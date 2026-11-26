@@ -76,11 +76,17 @@ describe('calculators', () => {
 });
 
 describe('no state chosen yet', () => {
-  it('gives a general answer, never another state’s rule', () => {
-    expect(getSpec('sign', 'en').run({ st: 0, doc: 1 }, {}).head[0]).toBe('Most states want a notary, but each state differs');
-    for (const cap of [1, 2, 3]) {
-      const r = getSpec('route', 'en').run({ st: 0, cap, has: 1, need: 3 }, {});
-      expect(JSON.stringify(r)).not.toMatch(/Alabama|Ala\. Code/);
+  it('every state field starts empty (no answer until the reader chooses), remembered across pages', () => {
+    for (const k of ['sign', 'valid', 'route', 'emerg', 'diy']) {
+      const st = getSpec(k, 'en').inputs.find((i) => i.id === 'st')!;
+      expect(st.def, k).toBe(0);
+      expect(st.choisir, k).toBe('Choose your state');
+      expect(st.remember, k).toBe('poabystate-st');
     }
+  });
+  it('no law citation in the result lines: they go in the folded sources', () => {
+    const r = getSpec('route', 'en').run({ st: 5, cap: 3, has: 1, need: 3 }, {});
+    expect(JSON.stringify(r.rows)).not.toMatch(/§|Code/);
+    expect(r.sources).toMatch(/Cal\. Prob\. Code/);
   });
 });

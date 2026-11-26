@@ -9,7 +9,7 @@ export default definePage({
   h1: 'Power of attorney revocation: how to cancel it properly',
   intro: `A <strong>power of attorney revocation form</strong> is a signed statement that ends the agent’s authority. The principal must still have capacity to sign it; a notary is not demanded by most statutes, but in ${n(N.poaNotary())} of the 50 states and DC the original needed one, and so should the revocation.`,
   resume: `Revoking a power of attorney takes more than tearing up the original. Copies are in the agent’s hands, at the bank, with the brokerage or recorded with the county, and each of these holders may keep relying on the document until it learns that it was revoked. Most state laws protect a third party who acts in good faith without knowledge of the revocation, so the burden is on the principal to spread the news. The safe sequence is: sign a written revocation that identifies the original document by date and agent; have it notarized; deliver it to the agent with a request to return the original and copies; send it to every institution that has seen the power; and, if the power was recorded to sell or mortgage real estate, record the revocation in the same county.`,
-  tool: 'valid', toolDefaults: { ev: 3 },
+  tool: 'valid', toolDefaults: { ev: 3 }, toolLocked: ['ev'],
   body: (h) => `
 <h2>What a revocation form says</h2>
 <ul><li>The principal’s full name and address.</li><li>The power being revoked: its date, the agent’s name and, if recorded, the book and page or instrument number.</li><li>A plain statement: “I revoke this power of attorney and all authority granted under it.”</li><li>Whether a new power of attorney replaces it.</li><li>The date, signature and notary acknowledgment.</li></ul>

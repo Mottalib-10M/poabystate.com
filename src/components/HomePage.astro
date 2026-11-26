@@ -44,7 +44,7 @@ const others = STATES.filter((s) => !PAGE_OF[s.code]).map((s) => s.name);
   </nav>
   <p class="mb-8 rounded-lg border-l-4 border-accent-500 bg-white px-4 py-3 text-navy-900 shadow-sm"><strong>Most families need two papers:</strong> one for money (a financial power of attorney) and one for health (a health care power of attorney). Both must be signed while the person still understands what they sign.</p>
   <Clamp text={x.resume} lang={lang} id="clamp-home" class="mb-8" />
-  <article><Body html={x.body(h)} path={path} /></article>
+  <Fragment slot="fond"><Body html={x.body(h)} path={path} /></Fragment>
   <section data-chrome class="bande-teinte mt-10 rounded-lg px-4 py-5">
     <h2 class="mb-3 text-2xl font-bold text-navy-900">States with a page of their own</h2>
     <ul class="grid grid-cols-2 gap-2 text-sm sm:grid-cols-3 lg:grid-cols-4">

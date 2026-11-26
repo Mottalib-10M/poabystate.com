@@ -9,7 +9,7 @@ export default definePage({
   h1: 'Does a power of attorney need to be notarized?',
   intro: `Does a <strong>power of attorney need to be notarized</strong>? For a financial power, yes in most states, and banks expect a notary stamp even where the law does not. Choose your state below to see its exact rule.`,
   resume: `The notary question has three possible answers, and they differ for a financial power of attorney and for a health care document signed the same afternoon. Some statutes require the principal’s signature to be acknowledged before a notary public; some require one or two adult witnesses; some require both; a few, such as states that adopted the Uniform Power of Attorney Act without change, require only the principal’s signature and treat notarization as a strong recommendation, because a notarized signature is presumed genuine. Even where the statute is silent, practice is not: a county recorder will not record a deed signed by an agent whose power is not notarized, and many banks refuse an unnotarized document. So the safe rule everywhere is to notarize a financial power of attorney, and to add witnesses where your state asks for them.`,
-  tool: 'sign',
+  tool: 'sign', toolDefaults: { doc: 1 }, toolLocked: ['doc'],
   body: (h) => `
 <h2>Power of attorney notarized or witnessed: what each state requires</h2>
 <p>The table lists, for every state, who must be present when a financial power of attorney is signed. A rule such as “two witnesses or a notary” means either route is valid on its own. “A notary and two witnesses” means both, at the same sitting.</p>

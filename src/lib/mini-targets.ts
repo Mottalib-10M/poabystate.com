@@ -1,7 +1,7 @@
 /** Where the link under a mini-simulator leads: the page that carries the full calculator of that kind. */
 import { ROUTES, route } from '../i18n/routes';
 const HOME_OF: Record<string, string> = {
-  sign: 'does-power-of-attorney-need-to-be-notarized', valid: 'durable-power-of-attorney', route: 'guardianship-vs-power-of-attorney',
+  sign: 'home', valid: 'durable-power-of-attorney', route: 'guardianship-vs-power-of-attorney',
   minor: 'power-of-attorney-for-minor', irs: 'irs-2848', lps: 'lps-conservatorship', emerg: 'temporary-guardianship',
   diy: 'how-to-get-power-of-attorney', gcost: 'guardianship',
 };
