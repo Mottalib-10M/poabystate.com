@@ -18,7 +18,7 @@ const DOCS: Array<{ value: string; label: string; short: string; d: Doc }> = [
   { value: '1', label: 'Financial power of attorney', short: 'financial power of attorney', d: 'poa' },
   { value: '2', label: 'Health care directive (medical)', short: 'health care directive', d: 'hc' },
 ];
-const docIn: MiniInput = { id: 'doc', label: 'Document', def: E.doc, options: DOCS.map(({ value, label }) => ({ value, label })) };
+const docIn: MiniInput = { id: 'doc', label: 'Document', def: 0, choisir: 'Which paper?', options: DOCS.map(({ value, label }) => ({ value, label })) };
 const docOf = (v: number): Doc => (v === 2 ? 'hc' : 'poa');
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 /** A date as three fields (month, day, year): MiniSim only holds numbers. */
@@ -35,13 +35,14 @@ const isoOf = (v: Record<string, number>) => {
 };
 // Law citations go in the folded « Sources » under the result, never in its lines (check-simulateurs, §17.3).
 const readNote = (cite: string) => `Rule read on ${day(RETRIEVED)} in ${cite.replace(/\.$/, '')}.`;
-const NOT_ADVICE = 'Not legal advice: the clerk, the bank or a lawyer in your state may ask for more.';
+const NOT_ADVICE = 'Not legal advice: the bank, the hospital or a lawyer in your state may ask for more.';
+/** « Sign now, in front of … »; when the statute asks for no one, say so (naive testers, 2026-11-26: « in front of your signature alone »). */
+const signNow = (g: Parameters<typeof signLabel>[0]) => (g.n || g.w ? `Sign now, in front of ${signLabel(g)}` : 'Sign now: the law asks for no notary or witness, but banks usually want a notary');
 
 const SPECS: Record<string, (lang: string) => MiniSpec> = {
   sign: () => ({
     title: 'Who must be there when you sign?', cta: 'Every state’s signing rules',
     inputs: [stateIn(), docIn],
-    exemple: (v) => `Example: a ${DOCS[(v.doc || 1) - 1].short} in ${byIdx(v.st).name}`,
     run: (v) => {
       const s = byIdx(v.st); const d = docOf(v.doc); const g = signOf(s, d);
       const law = d === 'poa' ? s.poa : s.hc;
@@ -50,7 +51,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
         ['Witnesses', g.w === 0 ? 'None required' : g.or && g.n ? `${num(g.w)} (or a notary instead)` : num(g.w)],
         ['People needed besides the signer', g.or && g.n && g.w > 0 ? `1 notary, or ${num(g.w)} witnesses` : g.n && g.w > 0 ? `${num(peopleNeeded(g))} (1 notary + ${num(g.w)} witness${g.w > 1 ? 'es' : ''})` : num(peopleNeeded(g))],
       ];
-      if (d === 'poa') rows.push(['Official form', s.poa.form ? 'Yes: a free fill-in form printed in the state’s law' : 'No official form in the law: a general form that follows this state’s law works; a lawyer or legal aid office can check it'], ['Who can be a witness', 'Adults who are not the agent (the person you give the power to) and gain nothing from the paper; ask the notary'], ['Still works if the signer can no longer decide?', s.poa.durable ? 'Yes, unless the document says otherwise' : 'Only if the paper says so: look for “not affected by later incapacity”']);
+      if (d === 'poa') rows.push(['Official form', s.poa.form ? 'Yes: a free fill-in form printed in the state’s law' : 'No official form in the law: a general form that follows this state’s law works; a lawyer or legal aid office can check it'], ...(g.w > 0 ? [['Who can be a witness', 'Adults who are not the agent (the person you give the power to) and gain nothing from the paper; ask the notary'] as [string, string]] : []), ['Still works if the signer can no longer decide?', s.poa.durable ? 'Yes, unless the document says otherwise' : 'Only if the paper says so: look for “not affected by later incapacity”']);
       else rows.push(['Name in this state', cap(s.hc.doc)], ['Who cannot witness', s.hc.limits.replace(/ombudsman/, 'ombudsman (the state’s nursing-home advocate)')]);
       return {
         head: [`${d === 'poa' ? 'Financial power of attorney' : 'Health care directive'} in ${s.name}: sign in front of`, cap(signLabel(g))],
@@ -93,8 +94,8 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       const gap = (money && !hasMoney) || (health && !hasHealth);
       if (!gap) return { head: ['Another paper needed?', health && !money ? 'Health: covered. Money: not covered' : 'No: your papers already cover this'], rows: [...(v.cap === 2 ? [['Good and bad days?', 'Ask the doctor to note capacity before anything new is signed'] as [string, string]] : []), ...(v.need === 2 ? [['Money decisions', 'Not covered by a health paper: a financial power of attorney handles them'] as [string, string]] : []), ['Next step', v.need === 2 ? 'Give the doctor and the hospital a copy of the health care paper, and keep the original at hand.' : v.cap === 2 ? 'Keep the signed papers at hand and ask the doctor to note capacity in the file; give the bank or the hospital a copy of the paper that covers what they decide.' : 'Give the bank a copy of the financial power and the doctor a copy of the health care directive; ask what certification they need.'], ['Court needed?', 'No, while the documents cover what is needed']], note: NOT_ADVICE, sources: readNote(health ? s.hc.cite : s.poa.cite) };
       const missing = [money && !hasMoney ? 'a financial power of attorney' : '', health && !hasHealth ? `${/^[aeiou]/i.test(s.hc.doc) ? 'an' : 'a'} ${s.hc.doc}` : ''].filter(Boolean).join(' and ');
-      if (v.cap === 1) return { head: ['What to do', 'Sign a power of attorney now'], rows: [['Missing', cap(missing)], ['Signing rule (financial power of attorney)', cap(signLabel(s.poa.sign))], ['Signing rule (health care)', cap(signLabel(s.hc.sign))], ['Court needed?', 'No']], note: NOT_ADVICE, sources: readNote(s.poa.cite) };
-      if (v.cap === 2) return { head: ['What to do', 'Ask a doctor first'], alert: 'A document signed without capacity can be set aside: ask the doctor to note capacity on the day of signing, or a lawyer to supervise.', rows: [['Missing', cap(missing)], ['If the doctor says yes', `Sign now, in front of ${signLabel(s.poa.sign)}`], ['If not', `Ask the court to appoint someone (${s.g.term})`]], note: NOT_ADVICE, sources: readNote(s.g.cite) };
+      if (v.cap === 1) return { head: ['What to do', 'Sign a power of attorney now'], rows: [['Missing', cap(missing)], ['Signing rule (financial power of attorney)', cap(signLabel(s.poa.sign))], ['Signing rule (health care)', cap(signLabel(s.hc.sign))], ['Court needed?', 'No']], go: ['How to get the papers signed →', '/en/how-to-get-power-of-attorney/'], note: NOT_ADVICE, sources: readNote(s.poa.cite) };
+      if (v.cap === 2) return { head: ['What to do', 'Ask a doctor first'], alert: 'A document signed without capacity can be set aside: ask the doctor to note capacity on the day of signing, or a lawyer to supervise.', rows: [['Missing', cap(missing)], ['If the doctor says yes', signNow(s.poa.sign)], ['If not', `Ask the court to appoint someone (${s.g.term})`]], go: ['How to get the papers signed →', '/en/how-to-get-power-of-attorney/'], note: NOT_ADVICE, sources: `${readNote(s.poa.cite)} Guardianship: ${s.g.cite}.` };
       return { head: ['What to do', `Ask a court for ${s.g.term}`], alert: 'Nobody can sign a power of attorney for someone who has lost capacity: a court must appoint a decision-maker.', go: ['How guardianship works →', '/en/guardianship/'], rows: [['Missing', cap(missing)], ['Court', `Probate or family court of the county where the person lives (${s.name})`]], note: NOT_ADVICE, sources: readNote(s.g.cite) };
     },
   }),
