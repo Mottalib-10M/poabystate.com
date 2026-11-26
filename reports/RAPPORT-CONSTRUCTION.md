@@ -25,10 +25,16 @@ valeurs lues dans l'adresse), BaseLayout (`data-nav-liens text-white`), PageLayo
 |---|---|---|---|---|---|
 | 6 (avant portage, ancien protocole) | 37fe988 | 6/5/6 | 7/6/7 | 6/6/7 | 6,3 / 5,7 / 6,7 |
 | 07 | bfc5ee2 | 7/6/7 | 8/7/8 | 6/6/6 | 7,0 / 6,3 / 7,0 |
-| 08 | 92dc52a | en cours | | | |
+| 08 | 92dc52a | 7/6/7 | 8/8/7 | 7/7/6 | 7,3 / 7,0 / 6,7 |
+| 09 | b8b4b39 | 8/6/7 | 8/8/8 | 7/7/7 | 7,7 / 7,0 / 7,3 → **validé** |
+
+Statut : seuil atteint au tour 09 (check-test-naif : 0 défaut) ; arrêt. Reste (reporté, voir tour09/synthese.md) :
+règle du living will par État (FL § 765.302 vs § 765.202) et témoins du papier santé dans le résultat démence (ORC
+1337.12) à relire par un juriste ; présence de l'agent et signature à l'hôpital à sourcer ; libellés « Missing »,
+« If the doctor says yes », un seul nom pour le papier santé ; lien formulaire pour la procuration financière.
 
 `check-puis-captures.sh` tour 07 : rc 0 au 3e passage (1er : premier-écran sur les pages à lien — case à cocher 1 px
-du Clamp prise pour un simulateur ; 2e : contraste du bouton de lien, couleur `.hero-card a`). Tours 08 : statique
+du Clamp prise pour un simulateur ; 2e : contraste du bouton de lien, couleur `.hero-card a`). Tours 08 et 09 : statique
 lancé à la main hors check-sources (sources inchangées), navigateur + captures sous le verrou.
 
 ## Défauts de la factory rencontrés (aucune modification de `_trame`)
