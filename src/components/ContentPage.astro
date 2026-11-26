@@ -31,7 +31,7 @@ const toolHref = page.toolLocked?.includes('st') ? route('home', lang) : miniHre
       <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{page.h1}</h1>
       <p class="mt-2 text-base text-white sm:text-lg" set:html={page.intro} />
       {page.toolLink
-        ? <p data-outil class="hero-card mt-5 px-4 py-4"><a data-lien-outil href={page.toolLink[1]} class="inline-block rounded-lg bg-accent-600 px-4 py-3 text-base font-semibold text-white hover:bg-accent-700">{page.toolLink[0]} →</a></p>
+        ? <p data-outil class="hero-card mt-5 px-4 py-4"><a data-lien-outil href={page.toolLink[1]} class="inline-block rounded-lg bg-accent-600 px-4 py-3 text-base font-semibold !text-white no-underline hover:bg-accent-700">{page.toolLink[0]} →</a></p>
         : <div id="calculator" data-outil data-chrome class="hero-card mt-5 scroll-mt-20 px-1 [&_.rechner-mini]:my-0 [&_.rechner-mini]:border-0 [&_.rechner-mini]:shadow-none"><MiniSim client:load kind={page.tool} title={page.toolTitle} defaults={page.toolDefaults} locked={page.toolLocked} href={toolHref === '#calculator' ? undefined : toolHref} idPrefix="calc" /></div>}
     </div>
   </section>
