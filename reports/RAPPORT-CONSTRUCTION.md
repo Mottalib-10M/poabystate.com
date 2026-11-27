@@ -32,6 +32,25 @@ doc 2), general-power-of-attorney-form (diy, 1 document), guardianship-forms (gc
 springing-power-of-attorney (valid, « keeps working »). Les 5 pages santé qui gardent un lien pointent vers
 healthcare-directive ; les pages financières gardent leur lien (même question que la page notaire).
 
+**Contrôles** : build, tsc 0, vitest 173/173, check:statique 0 (après chapeau « Not a will: » de la page living will
+réécrit), check-puis-captures rc 0 (navigateur : layout, contraste, saisie 7 pages 0 défaut ; captures 90 images, 0
+erreur JS). Vu à l'écran : valeurs tapées et boutons enfoncés, réponse en gros, « Next step » sous chaque résultat avec
+son lien, première ligne en demi-gras (D5), repli D6 absent des 3 cas (aucun champ replié). Pas de texte `<Exemple>`
+sur ce site. Les nouvelles consignes de 17 h (étapes plus courtes, réponse vraie pour le cas) sont arrivées
+pendant le passage déjà en file : non appliquées.
+
+**Tour 10** (`reports/test-naif-2026-11-27-tour10`, version c084a29) : T1 7/7/8, T2 7/8/7, T3 7/7/7 → moyennes
+7,0 / 7,3 / 7,3 (tour 09 : 7,7 / 7,0 / 7,3) → **validé** (check-test-naif 0 défaut). Aucune correction après le tour.
+Reste : verdict « pas trop tard » en tête du résultat démence ; libellé « Sign now… banks usually want a notary » ;
+notaire non exigé pour le living will en Floride à dire (§ 765.302 lu) ; living will absent de l'accueil.
+
+**Défauts de factory vus à ce portage** : (1) `mini-specs.ts` du gabarit exporte `KINDS = () => …` alors que les sites
+nés avant exportent déjà `KINDS` (tableau) : la fusion trois voies laisse deux exports (build cassé) ; (2) `decoupe.py`
+liste le cas du testeur APRÈS l'accueil et les pages dans `lot-testeur-K.txt` (D4 annonçait le cas en premier) ;
+(3) test 27 l. 84 (étape donnée par la réponse) assoupli dans le site ; (4) check-sources : ~25 min à chaque
+`check:statique` (le cache ne garde que les sources vivantes ; 70 sources bloquées ou injoignables redemandées).
+
+
 ## État au 2026-11-26 (portage de la factory du 25/11 et du 26/11)
 
 **Portage** (commit 22d16e1) : fusion trois voies `git merge-file` avec pour base le gabarit au commit c30e997 (celui
@@ -59,6 +78,7 @@ valeurs lues dans l'adresse), BaseLayout (`data-nav-liens text-white`), PageLayo
 | 07 | bfc5ee2 | 7/6/7 | 8/7/8 | 6/6/6 | 7,0 / 6,3 / 7,0 |
 | 08 | 92dc52a | 7/6/7 | 8/8/7 | 7/7/6 | 7,3 / 7,0 / 6,7 |
 | 09 | b8b4b39 | 8/6/7 | 8/8/8 | 7/7/7 | 7,7 / 7,0 / 7,3 → **validé** |
+| 10 (factory 27/11) | c084a29 | 7/7/8 | 7/8/7 | 7/7/7 | 7,0 / 7,3 / 7,3 → **validé** |
 
 Statut : seuil atteint au tour 09 (check-test-naif : 0 défaut) ; arrêt. Reste (reporté, voir tour09/synthese.md) :
 règle du living will par État (FL § 765.302 vs § 765.202) et témoins du papier santé dans le résultat démence (ORC
