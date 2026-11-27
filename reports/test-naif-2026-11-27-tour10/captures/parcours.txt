@@ -1,0 +1,22 @@
+01 / → /en/
+02 menu ☰ ouvert (rubriques dépliées)
+01 même page, replis ouverts (« 01-accueil-replis-… »)
+03 /en/does-power-of-attorney-need-to-be-notarized/
+03 même page, replis ouverts (« 03-en-does-power-of-attorney-need-to-be-not-replis-… »)
+04 /en/power-of-attorney-florida/
+04 même page, replis ouverts (« 04-en-power-of-attorney-florida-replis-… »)
+05 /en/guardianship-vs-power-of-attorney/
+05 même page, replis ouverts (« 05-en-guardianship-vs-power-of-attorney-replis-… »)
+06 /en/living-will/
+06 même page, replis ouverts (« 06-en-living-will-replis-… »)
+07 /en/healthcare-directive/
+07 même page, replis ouverts (« 07-en-healthcare-directive-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+08 /en/power-of-attorney-with-dementia/ (gestes : choisir=#calc-route-st=36 · cliquer=#calculator fieldset[data-boutons]:nth-of-type(1) [data-choix="2"] · cliquer=#calculator fieldset[data-boutons]:nth-of-type(2) [data-choix="1"])
+08 même page, replis ouverts (« 08-en-power-of-attorney-with-dementia-36-2-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+09 /en/ (gestes : choisir=#home-sign-st=44 · cliquer=#calculator [data-boutons] [data-choix="1"])
+09 même page, replis ouverts (« 09-en-44-1-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+10 /en/living-will/ (gestes : choisir=#calc-lw-st=10)
+10 même page, replis ouverts (« 10-en-living-will-10-replis-… »)

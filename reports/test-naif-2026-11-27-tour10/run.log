@@ -1,0 +1,18 @@
+1/3 check:statique → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com/reports/logs/poabystate.com-statique-2026-11-27T16-57-58.log
+verrou Playwright occupé (/Users/mottalib/Documents/GitHub/.playwright.lock) : en file d'attente, au plus 14400 s ; la commande partira seule
+verrou Playwright : toujours en attente (5 min)
+verrou Playwright : toujours en attente (10 min)
+verrou Playwright : toujours en attente (15 min)
+verrou Playwright : toujours en attente (20 min)
+verrou Playwright : toujours en attente (25 min)
+verrou Playwright : toujours en attente (30 min)
+verrou Playwright pris : départ
+2/3 check:navigateur (sous verrou) → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com/reports/logs/poabystate.com-navigateur-2026-11-27T17-58-20.log
+port libre : 59585
+3/3 captures → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com/reports/logs/poabystate.com-captures-2026-11-27T17-58-20.log
+captures : / → /en/, déjà capturée : ignorée
+découpe : pages coupées au plafond : 01-accueil-replis, 03-en-does-power-of-attorney-need-to-be-not-replis, 04-en-power-of-attorney-florida-replis, 05-en-guardianship-vs-power-of-attorney-replis, 06-en-living-will-replis, 07-en-healthcare-directive-replis, 08-en-power-of-attorney-with-dementia-36-2-replis, 09-en-44-1, 09-en-44-1-replis, 10-en-living-will-10-replis
+découpe : 90 image(s), 0 vide(s) retirée(s)
+découpe : 3 lot(s) de testeur écrits (lot-testeur-K.txt : son cas + accueil + menu + 3 page(s), le reste en référence)
+captures : 22 écran(s) de départ dans /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/poabystate.com/reports/test-naif-2026-11-27-tour10/captures · en-US America/New_York · erreurs JS : 0
+rc=0
