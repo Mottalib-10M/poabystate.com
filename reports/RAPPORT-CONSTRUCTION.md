@@ -1,5 +1,37 @@
 # Rapport de construction : poabystate.com
 
+## État au 2026-11-27 (portage factory C + D + D3 + D4 + D5 + D6, tour 10)
+
+**Portage** : fusion trois voies, base = gabarit `_trame` d706803 (celui du portage du 26/11), cible = `_trame` d176c91 puis
+eb57ea2 (D6). Copiés tels quels (fichiers du site identiques à la base) : scripts (check-*, gen-legal-pages, typo-nbsp,
+nouveaux check-charte, check-reste-autre-site, onglet-neuf), MiniSimAutonome, kit, NumberField, format, libelles-trame,
+mini-etat, mini-types, Exemple.astro, exemple-page.ts, tests 25/26/26c/27/27b/27c/27d/27e. Fusionnés : MiniSim (garde
+`lk` + spec mémoïsée ; lecture maison de l'adresse retirée, faite par useMiniEtat depuis C), PageLayout (prop `hero`),
+mini-specs (cache `DEJA`, `KINDS()` ; l'ancien `KINDS` tableau du site retiré, poa.test.ts adapté). package.json :
+typescript, tsc, check-charte, check-reste-autre-site, relever-statique. astro.config : `lastmod` en chaîne ISO (tsc).
+ContentPage : `dateEnHaut` retiré des pages à lien d'outil (C4). Test 27 l. 84 assoupli dans le site (étape par réponse,
+repris de schuldnerrechner.de, commenté).
+
+**Specs** : une étape suivante par issue (`ensuite` dans chaque réponse ; `lps` : `sansEnsuite`) tirée du texte déjà publié
+du site ; `lignesLibres` sur les 8 outils sans argent ; lignes allégées (« People needed besides the signer », « Next
+steps », « Renewal reminder », « Ask for a hearing by », « Number of years » sortis ou passés en étape suivante ;
+« Uniform Act state? » en Détails). Dates d'exemple = aujourd'hui (`dateExemple`). Aucun texte d'exemple chiffré dans
+les pages (rien à mettre dans `<Exemple>`).
+
+**Reproches du tour 09 traités** : un seul nom « health care directive » (nom de l'État entre parenthèses une fois) ;
+« Missing » → « You still need », « If the doctor says yes » → « Financial power of attorney, once the doctor agrees »,
+« If not » → « If the doctor says the person cannot decide » ; lien « Find the form » sous le résultat de la procuration
+financière ; résultat démence : ligne « Who cannot witness the health care directive » (Ohio : ORC 1337.12(B) lu,
+texte de states.json réécrit) ; nouvel outil `lw` sur la page living will (Floride : § 765.302 lu sur leg.state.fl.us,
+§ 765.202 aussi ; ailleurs, le résultat dit honnêtement que la règle propre au living will n'est pas vérifiée) ;
+« the bank » retiré de la mention des résultats médicaux. Non affirmé (non sourcé) : présence de l'agent, signature à
+l'hôpital. Sources lues : `reports/sources-tour10.md`.
+
+**Outils remis à la place des liens** (check-simulateurs lit maintenant les `defaults`) : healthcare-directive (sign,
+doc 2), general-power-of-attorney-form (diy, 1 document), guardianship-forms (gcost, 0 heure d'avocat),
+springing-power-of-attorney (valid, « keeps working »). Les 5 pages santé qui gardent un lien pointent vers
+healthcare-directive ; les pages financières gardent leur lien (même question que la page notaire).
+
 ## État au 2026-11-26 (portage de la factory du 25/11 et du 26/11)
 
 **Portage** (commit 22d16e1) : fusion trois voies `git merge-file` avec pour base le gabarit au commit c30e997 (celui

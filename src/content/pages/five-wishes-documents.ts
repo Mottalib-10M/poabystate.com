@@ -9,7 +9,7 @@ export default definePage({
   h1: 'Five Wishes documents: the plain-language advance directive',
   intro: `<strong>Five Wishes</strong> is a widely used advance directive written in everyday language by the nonprofit Aging with Dignity. It must still be signed under your state’s rules: two witnesses in ${n(N.hcTwoW())} of the 50 states and DC.`,
   resume: `Five Wishes asks five questions instead of quoting statutes: who you want to make care decisions when you cannot; the kind of medical treatment you want or do not want; how comfortable you want to be; how you want people to treat you; and what you want your loved ones to know. The first two wishes do the legal work of a health care power of attorney and a living will; the other three are personal and spiritual, and many families value them most. The document is accepted as a legal advance directive in most states, but a few states require their own statutory form or specific wording, so residents there attach the state form. It is sold by its publisher, often in bulk through hospitals and employers; the state’s official form, by contrast, is free.`,
-  tool: 'sign', toolLink: ['Check how your directive must be signed in your state', '/en/living-will/?doc=2'], toolTitle: 'How your directive must be signed',
+  tool: 'sign', toolLink: ['Check how your directive must be signed in your state', '/en/healthcare-directive/?doc=2'], toolTitle: 'How your directive must be signed',
   body: (h) => `
 <h2>The five wishes</h2>
 <ol><li>The person I want to make care decisions for me when I can’t.</li><li>The kind of medical treatment I want or don’t want.</li><li>How comfortable I want to be.</li><li>How I want people to treat me.</li><li>What I want my loved ones to know.</li></ol>

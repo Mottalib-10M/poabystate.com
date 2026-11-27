@@ -3,7 +3,7 @@ import { ROUTES, route } from '../i18n/routes';
 const HOME_OF: Record<string, string> = {
   sign: 'home', valid: 'durable-power-of-attorney', route: 'guardianship-vs-power-of-attorney',
   minor: 'power-of-attorney-for-minor', irs: 'irs-2848', lps: 'lps-conservatorship', emerg: 'temporary-guardianship',
-  diy: 'how-to-get-power-of-attorney', gcost: 'guardianship',
+  diy: 'how-to-get-power-of-attorney', gcost: 'guardianship', lw: 'living-will',
 };
 export function miniHref(kind: string, here: string): string {
   const id = HOME_OF[kind];

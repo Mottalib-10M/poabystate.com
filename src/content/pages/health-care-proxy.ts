@@ -9,7 +9,7 @@ export default definePage({
   h1: 'Health care proxy: naming your health care agent',
   intro: `A <strong>health care proxy</strong> names the person who makes medical decisions when you cannot. In New York it is signed before ${signLabel(st('NY').hc.sign)}; the checker below shows the New York rule, and you can change the state.`,
   resume: `“Health care proxy” is the legal name of the medical power of attorney in New York and Massachusetts, and the everyday name for it in much of the country. New York’s proxy law, Article 29-C of the Public Health Law, is short: you appoint an agent, optionally an alternate, and may write limits or wishes; two adult witnesses sign; the agent can then make any health decision you could, including about life-sustaining treatment, once a doctor determines you lack capacity. One trap is specific to New York: unless your wishes on artificial nutrition and hydration are reasonably known, the agent cannot refuse them, so the form invites you to state them. Massachusetts follows a similar model under chapter 201D. Neither state has a living will statute, which makes the proxy the key document there.`,
-  tool: 'sign', toolLink: ['Check how a health care proxy is signed in your state', '/en/living-will/?doc=2'],
+  tool: 'sign', toolLink: ['Check how a health care proxy is signed in your state', '/en/healthcare-directive/?doc=2'],
   body: (h) => `
 <h2>New York health care proxy at a glance</h2>
 ${stateFacts(h, 'NY')}

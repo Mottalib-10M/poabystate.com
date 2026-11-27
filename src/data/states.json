@@ -359,7 +359,17 @@
     "emDays": 90,
     "emCite": "Fla. Stat. § 744.3031"
    },
-   "read": "statute"
+   "read": "statute",
+   "lw": {
+    "cite": "Fla. Stat. § 765.302",
+    "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0765/Sections/0765.302.html",
+    "sign": {
+     "n": false,
+     "w": 2,
+     "or": false
+    },
+    "limits": "At least one of the two witnesses must be neither your spouse nor a blood relative"
+   }
   },
   {
    "code": "GA",
@@ -1288,8 +1298,9 @@
      "w": 2,
      "or": true
     },
-    "limits": "Not a relative, the agent, your doctor or your nursing home administrator",
-    "form": null
+    "limits": "Not a relative by blood, marriage or adoption, the agent or alternate agent, the attending doctor, or the administrator of the signer’s nursing home; witnesses must be adults",
+    "form": null,
+    "note": "Witness rule read in Ohio Rev. Code § 1337.12(B) on 2026-11-27 (archived copy of codes.ohio.gov)."
    },
    "g": {
     "term": "guardianship",

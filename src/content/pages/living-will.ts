@@ -7,9 +7,9 @@ export default definePage({
   title: 'Living Will 2026: What It Covers and Signing Rules by State',
   description: 'Living will in 2026: what it covers, how it differs from a health care power of attorney, the signing rule of every state and where to find your form.',
   h1: 'Living will: your instructions on life-sustaining treatment',
-  intro: `Not a will: a <strong>living will</strong> is about medical care, not money. It tells doctors which life-sustaining treatments you want or refuse if you cannot speak for yourself. ${n(N.hcTwoW())} of the 50 states and DC ask for two witnesses when you sign it; check yours.`,
+  intro: `A <strong>living will</strong> is about medical care, not money. It tells doctors which life-sustaining treatments you want or refuse if you cannot speak for yourself. ${n(N.hcTwoW())} of the 50 states and DC ask for two witnesses when you sign it; check yours.`,
   resume: `Despite its name, a living will has nothing to do with property. It is a written instruction to doctors about medical treatment at the end of life, in situations the statute usually defines: a terminal condition, permanent unconsciousness, or in some states an end-stage condition such as advanced dementia. It answers questions such as whether to be kept on a ventilator, resuscitated, fed through a tube, or given dialysis, and how much pain relief to accept. It speaks only when two things are true: you cannot make or communicate decisions, and you are in one of the conditions it covers. Because no document can foresee every situation, most planners pair it with a health care proxy who interprets it, and many states now combine both in one advance directive form.`,
-  tool: 'sign', toolDefaults: { doc: 2 }, toolLocked: ['doc'], toolTitle: 'How a living will is signed in your state',
+  tool: 'lw',
   body: (h) => `
 <h2>What a living will covers</h2>
 <ul><li>Cardiopulmonary resuscitation and mechanical ventilation.</li><li>Artificial nutrition and hydration, which many states treat separately and ask you to initial.</li><li>Dialysis, antibiotics, surgery in a terminal condition.</li><li>Comfort care and pain medication, even if it may shorten life.</li><li>Organ donation, in many state forms.</li></ul>

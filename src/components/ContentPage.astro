@@ -25,7 +25,7 @@ const related = page.related.filter((id) => ROUTES.some((r) => r.id === id)).map
 const sources = page.sources.map(([name, url]) => ({ name, url }));
 const toolHref = page.toolLocked?.includes('st') ? route('home', lang) : miniHref(page.tool, path);
 ---
-<PageLayout dateEnHaut={!!page.toolLink} title={page.title} description={page.description} lang={lang} jsonLd={jsonLd} faqs={page.faqs} related={related} sources={sources} breadcrumbs={[{ label: group.label }, { label: page.nav }]}>
+<PageLayout title={page.title} description={page.description} lang={lang} jsonLd={jsonLd} faqs={page.faqs} related={related} sources={sources} breadcrumbs={[{ label: group.label }, { label: page.nav }]}>
   <section slot="hero" class="hero-band mt-3">
     <div class="mx-auto max-w-6xl px-4 pb-6 pt-6">
       <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">{page.h1}</h1>

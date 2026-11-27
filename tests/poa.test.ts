@@ -65,8 +65,8 @@ describe('dates and costs', () => {
 });
 describe('calculators', () => {
   it('every kind runs on its defaults', () => {
-    for (const k of KINDS) {
-      const spec = getSpec(k);
+    for (const k of KINDS()) {
+      const spec = getSpec(k, 'en');
       const v: Record<string, number> = {};
       for (const i of spec.inputs) v[i.id] = i.def;
       const r = spec.run(v, {});

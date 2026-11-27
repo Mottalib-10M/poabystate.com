@@ -11,6 +11,8 @@ export interface StateRow {
   code: string; name: string;
   poa: { cite: string; url: string; sign: Sign; durable: boolean; upoaa: string | null; form: boolean; note?: string };
   hc: { doc: string; cite: string; url: string; sign: Sign; limits: string; form: string | null; note?: string };
+  /** Separate living-will rule, only where its statute was read (FL § 765.302, 2026-11-27). */
+  lw?: { cite: string; url: string; sign: Sign; limits: string };
   g: { term: string; cite: string; url: string; emDays: number | null; emCite: string | null; note?: string };
   /** 'statute': read on the legislature's site; 'mirror': read on a public mirror of the code; 'secondary': rule from secondary sources, statute text not confirmed. */
   read: 'statute' | 'mirror' | 'secondary';
