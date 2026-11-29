@@ -18,8 +18,12 @@ const vFL = stillValid(FL, 'silent', 'incapacity'); const vTX = stillValid(TX, '
 const secondary = STATES.filter((s) => s.read === 'secondary').map((s) => s.name).join(', ');
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'How we read the laws', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'How we read the laws', path }])]} breadcrumbs={[{ label: 'How we read the laws' }]}>
+  <section slot="hero" class="hero-band mt-3">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-6">
+      <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">How we read the power of attorney laws</h1>
+    </div>
+  </section>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>How we read the power of attorney laws</h1>
     <p><strong>Every rule on this site comes from the statute of the state, read on {day(RETRIEVED)}, and every page and calculator computes from one data file built from those readings. Nothing is a legal opinion and nothing updates by itself.</strong></p>
     <p>{VALUE}</p>
     <h2>1. Three statutes in {num(N_STATES)} jurisdictions</h2>

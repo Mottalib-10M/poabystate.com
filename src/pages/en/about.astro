@@ -12,8 +12,12 @@ const title = 'POA By State: Who Reads These Signing Rules, About, 2026';
 const description = 'POA By State in 2026: who publishes it, which statutes it reads for powers of attorney, directives and guardianship, what it leaves out and why it is free.';
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <section slot="hero" class="hero-band mt-3">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-6">
+      <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">About POA By State</h1>
+    </div>
+  </section>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>About POA By State</h1>
     <p>{AUTHOR_DESC.en}</p>
     <h2>Why this site exists</h2>
     <p>A family that needs a power of attorney, often in a hurry because a parent is ill, asks practical questions: who has to be in the room when we sign, does it need a notary, will the bank accept it, and what if Mom can no longer sign at all. The first search results mostly belong to sellers of forms, online notaries and lawyer directories, which answer in general terms and then sell the next step. State statutes give the exact answer but are hard to read.</p>

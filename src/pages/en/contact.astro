@@ -8,8 +8,12 @@ const path = route('contact', lang);
 const description = 'Write to POA By State about a signing rule, a state form or a guardianship statute that changed. E-mail only: no legal advice, nothing passed on to a lawyer.';
 ---
 <PageLayout title="Contact POA By State: report a signing rule that changed" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <section slot="hero" class="hero-band mt-3">
+    <div class="mx-auto max-w-6xl px-4 pb-6 pt-6">
+      <h1 class="font-serif text-[1.75rem] font-bold text-white max-sm:leading-tight sm:text-3xl md:text-4xl">Contact</h1>
+    </div>
+  </section>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Contact</h1>
     <p>By e-mail: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form and no phone line, and nothing you write is passed on to a lawyer, a law firm or anyone else.</p>
     <h2>What helps us most</h2>
     <ul>
