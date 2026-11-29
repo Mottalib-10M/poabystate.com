@@ -3,7 +3,7 @@ import type { FAQ, Helpers } from '../lib/page-types';
 import { N, n, allStatesTable } from '../lib/blocks';
 import { N_STATES, IRS_FUTURE_YEARS, STATES } from '../lib/engine/poa';
 import { num } from '../lib/fmt';
-export const VALUE = 'This site does better than the first search result because it gives, for your state and your document, exactly who must be there when you sign (witnesses, a notary, who is excluded), whether a power of attorney survives incapacity and where to find the free official form, with the law cited and dated, without selling anything.';
+export const VALUE = 'Most pages on powers of attorney stay general and push a paid form. This site gives, for your state and your document, exactly who must be there when you sign (witnesses, a notary, who is excluded), whether a power of attorney survives incapacity and where to find the free official form, with the law cited and dated, without selling anything.';
 const noEm = () => STATES.filter((s) => s.g.emDays === null).length;
 export const HOME = {
   title: 'Power of Attorney by State 2026: Who Must Sign and Witness',
