@@ -23,7 +23,7 @@ export const HOME = {
 <li><strong>Money and property</strong>: a ${h.a('financial-power-of-attorney', 'financial power of attorney')}, general or ${h.a('limited-power-of-attorney', 'limited')} to one task such as selling a house or a ${h.a('vehicle-power-of-attorney', 'vehicle title transfer')}.</li>
 <li><strong>Health care</strong>: a ${h.a('medical-power-of-attorney', 'medical power of attorney')}, called a ${h.a('health-care-proxy', 'health care proxy')} in New York and Massachusetts, a patient advocate designation in Michigan.</li>
 <li><strong>End-of-life wishes</strong>: a ${h.a('living-will', 'living will')}, often combined with the agent in one ${h.a('advance-directive-form', 'advance directive form')}.</li>
-<li><strong>Taxes</strong>: IRS ${h.a('irs-2848', 'Form 2848')}, which can list future tax periods up to ${num(IRS_FUTURE_YEARS)} years after the IRS receives it.</li>
+<li><strong>Taxes</strong>: IRS ${h.a('irs-2848', 'Form 2848')}, which can list future tax periods up to ${num(IRS_FUTURE_YEARS)} years after December 31 of the year the IRS receives it.</li>
 <li><strong>Children</strong>: a ${h.a('power-of-attorney-for-minor', 'power of attorney for a minor')}, for a parent who will be away.</li>
 </ul>
 <h2>Health care documents by state</h2>

@@ -164,7 +164,7 @@ const SPECS: Record<string, (lang: string) => MiniSpec> = {
       const last = latestFutureYear(v.recv);
       return {
         head: ['Last calendar year you can list', String(last)],
-        rows: [['Years to write on line 3', `${v.from} through ${last}`], ['Future limit', `${num(IRS_FUTURE_YEARS)} years after the IRS receives the form`]],
+        rows: [['Years to write on line 3', `${v.from} through ${last}`], ['Future limit', `${num(IRS_FUTURE_YEARS)} years after December 31 of the year the IRS receives the form`]],
         ensuite: { texte: `Write “${v.from} through ${last}” on line 3 of Form 2848, list each tax matter, then send the form to the IRS.` },
         note: 'Past years have no limit on Form 2848; list each year or a range, never “all years”. Source: Instructions for Form 2848, line 3.',
       };

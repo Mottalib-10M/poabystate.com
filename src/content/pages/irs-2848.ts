@@ -8,7 +8,7 @@ export default definePage({
   title: 'IRS 2848 Form 2026: Who Can Represent You and Which Years',
   description: 'IRS Form 2848 in 2026: who can represent you before the IRS, which tax years and future periods you can list, how to file it, and how it differs from a POA.',
   h1: 'IRS Form 2848: power of attorney before the IRS',
-  intro: `<strong>IRS Form 2848</strong> lets an authorized representative act for you before the IRS. Future tax years are allowed only if they end within ${num(IRS_FUTURE_YEARS)} years of receipt: a form received in ${YEAR} can cover years through ${latestFutureYear(YEAR)}.`,
+  intro: `<strong>IRS Form 2848</strong> lets an authorized representative act for you before the IRS. Future tax years are allowed only up to ${num(IRS_FUTURE_YEARS)} years after December 31 of the year the IRS receives the form: a form received in ${YEAR} can cover years through ${latestFutureYear(YEAR)}.`,
   resume: `Form 2848, Power of Attorney and Declaration of Representative, is the IRS’s own limited power of attorney. It authorizes a person who is allowed to practice before the IRS, such as an attorney, a certified public accountant, an enrolled agent or, in narrower cases, a family member or an unenrolled return preparer, to receive confidential tax information and to act for the taxpayer: sign agreements, argue an audit, request a payment plan. It is not the same as a family member’s general power of attorney, although the IRS will accept a general power if it is attached to a Form 2848 completed by the agent. Every tax matter must be named, with the type of tax, the form number and the years or periods, and the IRS refuses general phrases such as “all years”.`,
   tool: 'irs',
   body: (h) => `

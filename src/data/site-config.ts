@@ -10,7 +10,8 @@ export const CURRENCY = 'USD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026-11-25';
-export const LAST_UPDATED = '2026-11-25';
+/** Date du dernier changement du contenu, tirée de git par scripts/date-maj.mjs (MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of power of attorney, advance directive and guardianship rules, read state by state from statutes and court pages"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners reads, for the 50 states and the District of Columbia, the statute that governs each power of attorney, health care directive and guardianship, then lays out what a person signing or filing needs first: which document fits, how many witnesses, whether a notary is required, who cannot act as witness, whether the power survives incapacity and where the free state form is. Each rule carries its citation and the day it was read. We are not a law firm, give no legal advice, sell no forms and ask for no contact details."};
